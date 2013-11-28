@@ -1,12 +1,12 @@
-joola.io
-========
-**Overview:** the open-source data analytics framework
+joola.io/lib/sdk/common/api
+===========================
+Provides a proxy for communicating with a joola.io node.
 
-Licensed under GNU General Public License 3.0 or later.
-Some rights reserved. See LICENSE, AUTHORS.
+```joola.io/lib/sdk/common/api``` provides the SDK with a centralized management for consuming data from a joola.io
+node. All API calls are routed through this interface.
 
 
 ---
 
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>*
+**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>. Some rights reserved. See LICENSE, AUTHORS*
 

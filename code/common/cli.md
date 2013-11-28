@@ -1,6 +1,6 @@
 joola.io/lib/common/cli
 =======================
-**Overview:** Provides CLI functionality and management for the runtime.
+Provides CLI functionality and management for the runtime.
 
 _message()
 ----------

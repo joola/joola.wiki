@@ -6,3 +6,7 @@ See LICENSE, AUTHORS.
 
 
 
+---
+
+**License:** *MIT <http://spdx.org/licenses/MIT>*
+

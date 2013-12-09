@@ -4,9 +4,3 @@ the open-source data analytics framework
  Some rights reserved. See LICENSE, AUTHORS.
 
 
----
-
----
-
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>*
-

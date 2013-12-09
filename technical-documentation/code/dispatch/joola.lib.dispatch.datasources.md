@@ -1,8 +1,7 @@
-Provides datasource functionality across the framework
+Provides datasource functionality across the framework.
 
- Uses joola.io [[dispatch-flow]].
-
- This module is responsible for the entire flow relating to `datasources`, for example: listing or adding a datasource.
+ The `datasources` dispatch manages the entire flow relating to datasources, for example: listing or adding a datasource.
+ The dispatch follows the guidelines and flow defined in [Disptach Flow](dispatch-flow).
 
 - [list](#list)
 - [add](#add)
@@ -11,8 +10,22 @@ Provides datasource functionality across the framework
 
 
 
-####list()###
-Lists all available data sources
+####list([callback])###
+Lists all configured data sources:
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the list of configured datasource.
+
+Configuration elements participating: `config:datasources`.
+
+Events raised via `dispatch`: `datasources:list-request`, `datasources:list-done`
+
+```js
+joola.dispatch.datasources.list(function(err, result) {
+	console.log(err, result);
+}
+```
 
 
 ---
@@ -46,9 +59,59 @@ joola.dispatch.datasources.add(options, function(err, result) {
 
 ---
 
----
+####update(options, [callback])###
+Updates a data source described in `options`:
+- `name` of the data source to update
+- the updated `type` of the updated data source
+- the updated `connectionString` for the data source
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the updated datasource.
+
+Configuration elements participating: `config:datasources`.
+
+Events raised via `dispatch`: `datasources:update-request`, `datasources:update-done`
+
+```js
+var options = {
+	name: 'existing datasource',
+	type: 'MySQL',
+	connectionString: 'tcp://someConnectionString'
+};
+
+joola.dispatch.datasources.update(options, function(err, result) {
+	console.log(err, result);
+}
+```
+
 
 ---
 
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>. Some rights reserved. See LICENSE, AUTHORS*
+####delete(options, [callback])###
+Deletes a data source described in `options`:
+- `name` of the data source to delete
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the deleted datasource.
+
+Configuration elements participating: `config:datasources`.
+
+Events raised via `dispatch`: `datasources:delete-request`, `datasources:delete-done`
+
+```js
+var options = {
+	name: 'existing datasource',
+	type: 'MySQL',
+	connectionString: 'tcp://someConnectionString'
+};
+
+joola.dispatch.datasources.delete(options, function(err, result) {
+	console.log(err, result);
+}
+```
+
+
+---
 

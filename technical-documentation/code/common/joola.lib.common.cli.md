@@ -38,9 +38,3 @@ The function returns a flag to indicate if execution should stop immediately aft
 
 ---
 
----
-
----
-
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>. Some rights reserved. See LICENSE, AUTHORS*
-

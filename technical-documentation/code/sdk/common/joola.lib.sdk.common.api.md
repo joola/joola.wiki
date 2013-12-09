@@ -14,9 +14,3 @@ The actual worker for getting a json object from the API service based on the op
 
 ---
 
----
-
----
-
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>. Some rights reserved. See LICENSE, AUTHORS*
-

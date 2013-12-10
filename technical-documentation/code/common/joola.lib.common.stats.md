@@ -21,8 +21,9 @@ joola.stats.statsEvents();
 ```
 
 
-####incr(\[key\], \[callback\])###
+####incr([key], [callback])###
 Increments a redis stats key
+
 ```js
 joola.stats.incr(key, function(value) {
 console.log(value);
@@ -34,7 +35,7 @@ console.log(value);
 
 **[key]**:  *String*,  The key that will be incremented
 
-**[callback]**:  *Function*,  called following execution with errors and results.
+**[callback]**:  *Function*,  called following execution with results.
 
 ---
 

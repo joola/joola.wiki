@@ -1,23 +1,24 @@
-joola.io
+Error management middleware for Express/Connect.
 
-
-Licensed under GNU General Public License 3.0 or later.
-Some rights reserved. See LICENSE, AUTHORS.
+ Catches processing issues raised by the HTTP server (Express/Connect) and handles them nicely.
 
 
 
-###Functions
+####error_400(req, res, next)###
+404 middleware. Catches errors of missing pages/resources and renders a pretty 404 page to the requestor.
 
-####error_400()###
-joola.io
-
-
-Licensed under GNU General Public License 3.0 or later.
-Some rights reserved. See LICENSE, AUTHORS.
-
+The function calls on completion an optional `next` with:
+- `err` if occured, an error object, else null.
 
 
 ---
 
-**License:** *GPL-3.0+ <http://spdx.org/licenses/GPL-3.0+>*
+####error_500(err, req, res, next)###
+500 middleware. Catches exceptions and errors raised as the result of processing and shows a pretty 500 page.
+
+The function calls on completion an optional `next` with:
+- `err` if occured, an error object, else null.
+
+
+---
 

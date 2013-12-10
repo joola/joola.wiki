@@ -24,7 +24,7 @@ joola.stats.statsEvents();
 ####incr(\[key\], \[callback\])###
 Increments a redis stats key
 ```js
-joola.stats.incr('stats:events:upstarts', function(value) {
+joola.stats.incr(key, function(value) {
 console.log(value);
 });
 ```

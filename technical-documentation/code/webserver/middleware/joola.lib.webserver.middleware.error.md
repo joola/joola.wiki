@@ -13,7 +13,7 @@ The function calls on completion an optional `next` with:
 
 ---
 
-####error_500(req, res, next)###
+####error_500(err, req, res, next)###
 500 middleware. Catches exceptions and errors raised as the result of processing and shows a pretty 500 page.
 
 The function calls on completion an optional `next` with:

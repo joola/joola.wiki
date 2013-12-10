@@ -8,7 +8,7 @@ Provides authentication functionality across the framework.
 
 `whitelist_extensions` holds the list of whitelisted file extensions. These will be treated as static files and access to them will be allowed.
 
-`whitelist_endpoints` holds the list of whitelisted endpoints. These will allowed.
+`whitelist_endpoints` holds the list of whitelisted endpoints. These will be allowed.
 
 ---
 

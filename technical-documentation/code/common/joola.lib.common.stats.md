@@ -21,17 +21,20 @@ joola.stats.statsEvents();
 ```
 
 
-####statsEvents()###
-Lists all stat events from redis
-
-Configuration elements participating: `config:datasources`.
-
-Events raised via `stats`: `stats:events`
-
+####incr(\[key\], \[callback\])###
+Increments a redis stats key
 ```js
-joola.stats.statsEvents();
+joola.stats.incr('stats:events:upstarts', function(value) {
+console.log(value);
+});
 ```
 
+
+**Parameters**
+
+**[key]**:  *String*,  The key that will be incremented
+
+**[callback]**:  *Function*,  called following execution with errors and results.
 
 ---
 

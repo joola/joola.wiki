@@ -1,14 +1,32 @@
 joola.io is a secure system, meaning that any request must have a secure context with a valid authentication token.
 
-### Authentication stores
+The topic of Authentication is broad and contains several sub-topics:
+- [Configuration](#configuration)
+- [Security context & tokens](#tokens)
+- [Data segregation](#segregate)
+- [Authentication stores](#stores)
+- [Single Sign On (SSO)](#sso)
 
+### Configuration
+//TODO: Add relevant configuration information
 
 ### Security context & tokens
+Each request handled by the system must have a security context, i.e. be assosciated to a valid user in the system.
+This ensures three main factors:
+- The request is made by a valid and authenticated user.
+- The action/endpoint requested by the user is allowed by his permissions.
+- The user will see only data relevant to his account.
+When a request is made, a [token validation](#tokens) process occurs, it ensures that we have a valid token and the user is
+authenticated and that the action/endpoint requested is allowed. During this process, we also force a `filter` on the request
+which is used throughout the framework to ensure only [relevant data](#segregate) for this user is communicated.
 
+#### Token generation
+joola.io exposes a dedicated endpoint `/api/auth/generateToken` for the purpose of token generation. 
 
-### Logical flow
+#### Token validation
 joola.io uses it's `auth` middleware to check every request and evaluate its validity, here's the logical flow:
 
+//TODO: Add link to full image
 [[/images/authentication-flow.png]]
 
 - Incoming request for non-static content
@@ -23,4 +41,11 @@ joola.io uses it's `auth` middleware to check every request and evaluate its val
 - If not, **return 500**
 - If permissions ok, **process request**
 
-### Custom authentication stores
+### Data segregation
+
+
+### Authentication stores
+
+#### Custom authentication stores
+
+

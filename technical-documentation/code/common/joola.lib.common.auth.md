@@ -59,12 +59,12 @@ The function calls on completion an optional `callback` with:
 
 ---
 
-####validateRoute(req, res, callback)###
-Validates that the requested route exists.
+####validateRoute(modulename, action, callback)###
+Validates that the requested route exists and yields a valid action.
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains a {boolean} indicating if the route is validated.
+- `result` contains a {Object} with the action from the route.
 
 
 ---

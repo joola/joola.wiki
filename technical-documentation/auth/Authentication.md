@@ -15,12 +15,12 @@ joola.io uses it's `auth` middleware to check every request and evaluate its val
 - Check for query string `token` parameter
 - If none, check request headers for `joola-token`
 - If none, check session for `joola-token`
--> If none, redirect to login/return 401
+-> If none, **redirect to login/return 401**
 - If exists, validate token not expired
--> If token not valid, return 401
+- If token not valid, **return 401**
 - If valid, retrieve user details from token
 - Check that the user has permission for target action
--> If not, return 500
--> If permissions ok, process request
+- If not, **return 500**
+- If permissions ok, **process request**
 
 ### Custom authentication stores

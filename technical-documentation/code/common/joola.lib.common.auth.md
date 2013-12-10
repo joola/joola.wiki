@@ -21,6 +21,34 @@ Manipulates the object `this` to an Authentication Exception to be returned to t
 
 ---
 
+####extendToken(token, callback)###
+Extends a security token expiration.
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+
+
+---
+
+####expireToken(token, callback)###
+Expires a security token.
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+
+
+---
+
+####generateToken(user, callback)###
+Generates a security token from the user's object.
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains a {Object} with the newly generated token.
+
+
+---
+
 ####validateToken(token, callback)###
 Validates that the requested token exists.
 

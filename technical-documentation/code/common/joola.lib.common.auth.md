@@ -4,6 +4,23 @@ Provides authentication functionality across the framework.
 
 
 
+###Members
+
+`whitelist_extensions` holds the list of whitelisted file extensions. These will be treated as static files and access to them will be allowed.
+
+`whitelist_endpoints` holds the list of whitelisted endpoints. These will allowed.
+
+---
+
+###Functions
+
+####AuthErrorTemplate(err)###
+Manipulates the object `this` to an Authentication Exception to be returned to the requestor.
+
+
+
+---
+
 ####validateToken(token, callback)###
 Validates that the requested token exists.
 
@@ -59,7 +76,7 @@ The main logic flow is:
  - Validate the route
  - If all is well, run the request
 
-The function calls on completion an optional `callback` with:
+The function calls on completion an optional `next` with:
 - `err` if occured, an error object, else null.
 
 Configuration elements participating: `config:authentication`.

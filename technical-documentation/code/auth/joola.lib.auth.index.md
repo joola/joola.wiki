@@ -10,6 +10,8 @@ Provides authentication functionality across the framework.
 
 `whitelist_endpoints` holds the list of whitelisted endpoints. These will be allowed.
 
+`whitelist_params` holds the list of whitelisted parameters that may be passed to the routing function. These will be allowed.
+
 ---
 
 ###Functions
@@ -26,6 +28,7 @@ Extends a security token expiration.
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
+- `result` contains a {Object} with the extended token.
 
 
 ---
@@ -54,7 +57,7 @@ Validates that the requested token exists.
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains a {boolean} indicating if the token is validated.
+- `result` contains a {Object} with the validated Token.
 
 
 ---

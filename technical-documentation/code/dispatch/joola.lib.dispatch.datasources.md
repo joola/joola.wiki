@@ -30,6 +30,26 @@ joola.dispatch.datasources.list(function(err, result) {
 
 ---
 
+####get([callback])###
+Gets a specific data source by name:
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the requested datasource.
+
+Configuration elements participating: `config:datasources`.
+
+Events raised via `dispatch`: `datasources:get-request`, `datasources:get-done`
+
+```js
+joola.dispatch.datasources.get('Test Data Source', function(err, result) {
+  console.log(err, result);
+}
+```
+
+
+---
+
 ####add(options, [callback])###
 Adds a new data source described in `options`:
 - `name` of the new data source

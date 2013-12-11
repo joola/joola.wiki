@@ -4,6 +4,7 @@ Provides user management functionality across the framework.
  The module follows the guidelines and flow defined in [Disptach Flow](dispatch-flow).
 
 - [list](#list)
+- [get](#get)
 - [add](#add)
 - [update](#update)
 - [delete](#delete)
@@ -30,6 +31,26 @@ joola.dispatch.users.list(function(err, result) {
 
 ---
 
+####get([callback])###
+Gets a specific user by username:
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the requested user.
+
+Configuration elements participating: `config:authentication:users`.
+
+Events raised via `dispatch`: `users:get-request`, `users:get-done`
+
+```js
+joola.dispatch.users.get('tester', function(err, result) {
+  console.log(err, result);
+}
+```
+
+
+---
+
 ####add(options, [callback])###
 Adds a new data source described in `options`:
 - `username` of the new user
@@ -44,10 +65,37 @@ Events raised via `dispatch`: `users:add-request`, `users:add-done`
 
 ```js
 var options = {
-  usernamename: 'newuser'
+  username: 'newuser'
 };
 
 joola.dispatch.users.add(options, function(err, result) {
+  console.log(err, result);
+}
+```
+
+
+---
+
+####update(options, [callback])###
+Updates an existing user described in `options`:
+- `username` name of the user (cannot be updated)
+- `displayName` pretty name for the user.
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the newly added user.
+
+Configuration elements participating: `config:authentication:users`.
+
+Events raised via `dispatch`: `users:update-request`, `users:update-done`
+
+```js
+var options = {
+  username: 'newuser',
+  displayName: 'updated display name'
+};
+
+joola.dispatch.users.update(options, function(err, result) {
   console.log(err, result);
 }
 ```

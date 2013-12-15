@@ -33,7 +33,7 @@ joola.dispatch.users.list(function(err, result) {
 
 ####get(username, [callback])###
 Gets a specific user by username:
-- `username` of the new data source
+- `username` of the user
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
@@ -84,7 +84,7 @@ Updates an existing user described in `options`:
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the newly added user.
+- `result` contains the updated user.
 
 Configuration elements participating: `config:authentication:users`.
 
@@ -104,7 +104,7 @@ joola.dispatch.users.update(options, function(err, result) {
 
 ---
 
-####list(options, [callback])###
+####delete(options, [callback])###
 Deletes a user described in `options`:
 - `username` of the user to delete
 

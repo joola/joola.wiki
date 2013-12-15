@@ -117,3 +117,75 @@ Events raised via `dispatch`: `auth:login-request`, `auth:login-success`, `auth:
 
 ---
 
+####hashPassword()###
+Hashes a plain text password using MD5.
+- `plainPassword` is the plain password to hash
+
+The function returns on completion a hashed string.
+
+```js
+var plainPassword = 'password'
+var hashed = joola.dispatch.users.hashPassword(plainPassword);
+console.log(plainPassword, hashed);
+```
+
+
+---
+
+####hashPassword(plainPassword, [salt])###
+Hashes a plain text password using MD5.
+- `plainPassword` is the plain password to hash
+
+The function returns on completion a hashed string.
+
+```js
+var plainPassword = 'password'
+var hashed = joola.dispatch.users.hashPassword(plainPassword);
+console.log(plainPassword, hashed);
+```
+
+
+**Returns**
+
+*string*,  hashed password with the hash.
+
+---
+
+####validatePassword()###
+Validates that a hash and plain password match
+- `plainPassword` is the plain password to hash
+- `hash` is the hashed password to verify
+
+The function returns on completion a bool indicating if the password and hash match.
+
+```js
+var plainPassword = 'password'
+var hash = 'hashedPassword'
+var match = joola.dispatch.users.validatePassword(plainPassword, hash);
+console.log(match);
+```
+
+
+---
+
+####validatePassword(plainPassword, hash)###
+Validates that a hash and plain password match
+- `plainPassword` is the plain password to hash
+- `hash` is the hashed password to verify
+
+The function returns on completion a bool indicating if the password and hash match.
+
+```js
+var plainPassword = 'password'
+var hash = 'hashedPassword'
+var match = joola.dispatch.users.validatePassword(plainPassword, hash);
+console.log(match);
+```
+
+
+**Returns**
+
+*bool*,  true if match.
+
+---
+

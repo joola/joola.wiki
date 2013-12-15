@@ -128,31 +128,14 @@ joola.dispatch.users.delete(options, function(err, result) {
 
 ---
 
-####hashPassword(plainPassword)###
-Hashes a plain text password using MD5.
-- `plainPassword` is the plain password to hash
-
-The function returns on completion a hashed string.
-
-```js
-var plainPassword = 'password'
-var hashed = joola.dispatch.users.hashPassword(plainPassword);
-console.log(plainPassword, hashed);
-```
-
-
-**Returns**
-
-*string*,  hashed password with the hash.
-
----
-
 ####authenticate(username, password)###
 Authenticates a user given username/password
 - `username` contains username to authenticate
 - `password` contains plain password for comparison to stored hash
 
 The function returns on completion a boolean indicating if the user is authenticated
+
+Events raised via `dispatch`: `users:authenticate-request`, `users:authenticate-done`
 
 ```js
 var plainPassword = 'password'

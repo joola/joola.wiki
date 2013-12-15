@@ -31,8 +31,9 @@ joola.dispatch.users.list(function(err, result) {
 
 ---
 
-####get([callback])###
+####get(username, [callback])###
 Gets a specific user by username:
+- `username` of the new data source
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.

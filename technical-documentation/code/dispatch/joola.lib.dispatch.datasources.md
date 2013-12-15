@@ -30,8 +30,9 @@ joola.dispatch.datasources.list(function(err, result) {
 
 ---
 
-####get([callback])###
+####get(dsname, [callback])###
 Gets a specific data source by name:
+- `dsname` of the new data source
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.

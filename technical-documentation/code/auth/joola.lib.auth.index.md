@@ -157,3 +157,45 @@ console.log(match);
 
 ---
 
+####getUserByToken(token, callback)###
+Validates that a hash and plain password match
+- `token` contains the token to translate into user
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains a {boolean} indicating if the action is validated.
+
+The function returns on completion the user object assosciated with the provided token.
+
+```js
+var token = '12345';
+joola.dispatch.users.getUserByToken(token, function(err, user){
+  console.log(user);
+});
+```
+
+
+---
+
+####login(username, password, callback)###
+Validates that a hash and plain password match
+- `username` contains the username
+- `password` contains the password
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains a {Object} with the user or null in case of invalid username/password
+
+The function returns on completion the user object assosciated with the login credentials.
+
+```js
+var username = 'demo';
+var password = 'password';
+joola.auth.login(username, password, function(err, user){
+  console.log(user);
+});
+```
+
+
+---
+

@@ -52,6 +52,27 @@ joola.dispatch.users.get('tester', function(err, result) {
 
 ---
 
+####getByToken(token, [callback])###
+Gets a specific user by username:
+- `token` to translate into user.
+
+The function calls on completion an optional `callback` with:
+- `err` if occured, an error object, else null.
+- `result` contains the requested user.
+
+Configuration elements participating: `config:authentication:users`.
+
+Events raised via `dispatch`: `users:getByToken-request`, `users:getByToken-done`
+
+```js
+joola.dispatch.users.getByToken('12345', function(err, result) {
+  console.log(err, result);
+}
+```
+
+
+---
+
 ####add(options, [callback])###
 Adds a new data source described in `options`:
 - `username` of the new user

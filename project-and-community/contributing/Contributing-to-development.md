@@ -60,7 +60,7 @@ please contact project admins to ensure you have been granted with an editor rol
 
 ## Submitting Changes
 
-* Sign the [Contributor License Agreement](CLA).
+* Sign the [Contributor License Agreement][cla].
 * Push your changes to a ticket branch in your fork of the repository.
 * Submit a pull request to the repository in the joola organization.
 * Update your JIRA ticket to mark that you have submitted code and are ready for it to be reviewed.
@@ -69,7 +69,9 @@ please contact project admins to ensure you have been granted with an editor rol
 # Additional Resources
 
 * [Issues tracker](http://github.com/joola/joola.io/issues)
-* [Contributor License Agreement](CLA)
+* [Contributor License Agreement][cla]
 * [General GitHub documentation](http://help.github.com/)
 * [GitHub pull request documentation](http://help.github.com/send-pull-requests/)
 * #joola.io IRC channel on freenode.org
+
+[cla]: https://github.com/joola/joola.io/wiki/CLA

@@ -5,6 +5,8 @@
 - [Data Integration](using-data-integration)
 - [Embedding](using-embedding)
 - [Extending](using-extending)
+- [[Troubleshooting]]
+- [[Walk-throughs]]
 
 **Subsystems**
 - [Core](subsystem-core)
@@ -19,7 +21,8 @@
 
 **The development process**
 - [[Overview]]
-- [Building and publishing](build-overview)
 - [[Contributing]]
+- [Roadmap](product-roadmap)
+- [Building and publishing](build-overview)
 
 **[[Code documentation]]**

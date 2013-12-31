@@ -9,11 +9,15 @@ The techincal documentation review the joola.io architecture, know-how and detai
 - [Extending](using-extending)
 
 **Subsystems**
-- [Core](subsystems-core)
-- [Dispatch](subsystems-core)
-- [Query](subsystems-core)
-- [Cache](subsystems-core)
-- [Authentication](subsystems-core)
+- [Core](subsystem-core)
+- [Common](subsystem-common)
+- [Dispatch](subsystem-dispatch)
+- [Collector](subsystems-collector)
+- [Query](subsystems-query)
+- [Cache](subsystems-cache)
+- [Authentication](subsystems-auth)
+- [Web Server](subsystems-webserver)
+- [SDK](subsystems-sdk)
 
 **The development process**
 - [[Overview]]

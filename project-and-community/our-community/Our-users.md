@@ -6,6 +6,6 @@ If you are using joola.io and want to be listed here, please email itay@joo.la.
 
 ## Use Cases
 
-| **Company_Name**           | **Snowplow Use Case**                                                                               |
+| **Company_Name**           | **joola.io Use Case**                                                                               |
 |:---------------------------|:-------------------------------------------------------------------------------------------|
 | **Your company here!**     | Please email itay@joo.la if you want to be listed here. |

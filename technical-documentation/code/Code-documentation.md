@@ -19,18 +19,18 @@ Contains all modules/code shared across the framework.
 
 
 
-<code><a href="lib\common\benchmark (jsdoc)">benchmark</a></code><code><a href="lib\common\cli (jsdoc)">cli</a></code><code><a href="lib\common\config (jsdoc)">config</a></code><code><a href="lib\common\domain (jsdoc)">domain</a></code><code><a href="lib\common\events (jsdoc)">events</a></code><code><a href="lib\common\globals (jsdoc)">globals</a></code><code><a href="lib\common\index (jsdoc)">index</a></code><code><a href="lib\common\logger (jsdoc)">logger</a></code><code><a href="lib\common\modifiers (jsdoc)">modifiers</a></code>
+<code><a href="lib\common\benchmark (jsdoc)">benchmark</a></code><code><a href="lib\common\cli (jsdoc)">cli</a></code><code><a href="lib\common\config (jsdoc)">config</a></code><code><a href="lib\common\domain (jsdoc)">domain</a></code><code><a href="lib\common\events (jsdoc)">events</a></code><code><a href="lib\common\globals (jsdoc)">globals</a></code><code><a href="lib\common\index (jsdoc)">index</a></code><code><a href="lib\common\logger (jsdoc)">logger</a></code>
 
-<code><a href="lib\common\mongo (jsdoc)">mongo</a></code><code><a href="lib\common\redis (jsdoc)">redis</a></code><code><a href="lib\common\repl (jsdoc)">repl</a></code><code><a href="lib\common\state (jsdoc)">state</a></code><code><a href="lib\common\stats (jsdoc)">stats</a></code><code><a href="lib\common\watchers (jsdoc)">watchers</a></code>
+<code><a href="lib\common\modifiers (jsdoc)">modifiers</a></code><code><a href="lib\common\mongo (jsdoc)">mongo</a></code><code><a href="lib\common\redis (jsdoc)">redis</a></code><code><a href="lib\common\repl (jsdoc)">repl</a></code><code><a href="lib\common\state (jsdoc)">state</a></code><code><a href="lib\common\stats (jsdoc)">stats</a></code><code><a href="lib\common\watchers (jsdoc)">watchers</a></code>
 
 #### dispatch
 
 
 
 
-<code><a href="lib\dispatch\datasources (jsdoc)">datasources</a></code><code><a href="lib\dispatch\datatables (jsdoc)">datatables</a></code><code><a href="lib\dispatch\dimensions (jsdoc)">dimensions</a></code><code><a href="lib\dispatch\index (jsdoc)">index</a></code><code><a href="lib\dispatch\logger (jsdoc)">logger</a></code><code><a href="lib\dispatch\metrics (jsdoc)">metrics</a></code><code><a href="lib\dispatch\organizations (jsdoc)">organizations</a></code><code><a href="lib\dispatch\permissions (jsdoc)">permissions</a></code><code><a href="lib\dispatch\roles (jsdoc)">roles</a></code>
+<code><a href="lib\dispatch\datasources (jsdoc)">datasources</a></code><code><a href="lib\dispatch\datatables (jsdoc)">datatables</a></code><code><a href="lib\dispatch\dimensions (jsdoc)">dimensions</a></code><code><a href="lib\dispatch\index (jsdoc)">index</a></code><code><a href="lib\dispatch\logger (jsdoc)">logger</a></code><code><a href="lib\dispatch\metrics (jsdoc)">metrics</a></code><code><a href="lib\dispatch\organizations (jsdoc)">organizations</a></code><code><a href="lib\dispatch\permissions (jsdoc)">permissions</a></code>
 
-<code><a href="lib\dispatch\system (jsdoc)">system</a></code><code><a href="lib\dispatch\test (jsdoc)">test</a></code><code><a href="lib\dispatch\users (jsdoc)">users</a></code>
+<code><a href="lib\dispatch\roles (jsdoc)">roles</a></code><code><a href="lib\dispatch\system (jsdoc)">system</a></code><code><a href="lib\dispatch\test (jsdoc)">test</a></code><code><a href="lib\dispatch\users (jsdoc)">users</a></code>
 
 #### sdk
 

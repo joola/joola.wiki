@@ -1,3 +1,7 @@
+<a name="top" />
+
+[HOME](Home) > [PROJECT & COMMUNITY](project-and-community) > **CLA**
+
 ## Why we have a CLA
 
 As the project sponsor, Joola Smart Solutions Ltd. would like to ensure the long-term viability of joola.io and its community.

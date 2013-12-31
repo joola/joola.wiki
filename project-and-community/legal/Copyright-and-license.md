@@ -1,3 +1,7 @@
+<a name="top" />
+
+[HOME](Home) > [PROJECT & COMMUNITY](project-and-community) > **Copyright and License**
+
 ## Copyright
 
 joola.io is copyright 2012-2014 Joola Smart Solutions Ltd.

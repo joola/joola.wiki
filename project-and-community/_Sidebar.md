@@ -6,11 +6,11 @@
 - [[Our contributors]] 
 - [[Testimonials]]  
 
-**[[Contributing]]** 
+**Contributing**
+- [Overview](Contributing)
 - [Development](Contributing-to-development)
 - [Documentation](Contributing-to-documentation)
-- Translations _(coming soon)_
 
-**Legal**  
+**Legal**
 - [Copyright & license](Copyright-and-license)  
 - [[CLA]]

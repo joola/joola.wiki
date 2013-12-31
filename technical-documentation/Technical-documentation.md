@@ -1,12 +1,27 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Technical-documentation)
+[**HOME**](Home) > **TECHNICAL DOCUMENTATION**
 
 The techincal documentation review the joola.io architecture, know-how and details breakdown of internal processes.
 
-## 1. The development process
+**Using joola.io**
+- [Setup Guide](setting-up-joola.io)
+- [Data Integration](using-data-integration)
+- [Embedding](using-embedding)
+- [Extending](using-extending)
 
-## 2. Building and publishing joola.io
+**Subsystems**
+- [Core](subsystems-core)
+- [Dispatch](subsystems-core)
+- [Query](subsystems-core)
+- [Cache](subsystems-core)
+- [Authentication](subsystems-core)
 
-## 3. Code documentation
+**The development process**
+- [[Overview]]
+- [Building and publishing](build-overview)
+- [[Contributing]]
 
-## 4. Using joola.io
+**[[Code documentation]]**
+
+
+
 

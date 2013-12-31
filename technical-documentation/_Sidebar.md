@@ -22,8 +22,8 @@
 
 **The development process**
 - [Overview](development-process-overview)
-- [Building](development-building)
 - [Testing](development-testing)
+- [Building](development-building)
 - [Versioning](development-versioning)
 - [Release and Publish](development-publish)
 - [[Contributing]]

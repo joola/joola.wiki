@@ -1,3 +1,5 @@
+<img src="http://i.imgur.com/Kx6l8s3.png" alt="joola.io logo" title="joola.io" align="right" />
+
 Welcome to **joola.io** - the open-source data analytics framework.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the joola.io project.
@@ -5,10 +7,25 @@ If this is your first time hearing about joola.io, we recommend starting with th
 
 ## Quick navigation
 
-| About joola.io             | Project & Community              | Setup Guide          | Technical Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About joola.io|joola.io-overview]] | [[Project & Community|project-and-community]]       | [[Setup Guide|Setting-up-joola.io]] | [[Technical Documentation|Technical-documentation]]|
-| Introducing joola.io - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running joola.io | Detailed technical documentation on joola.io and its five sub-systems |
+| **[Technical Docs] [techdocs]**     | **[Setup Guide] [setup]**     | **[Roadmap] [roadmap]**           | **[Contributing] [contributing]**           | **[About joola.io] [about]**     |
+|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|-------------------------------------|
+| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [roadmap-image]] [roadmap] | [![i4] [contributing-image]] [contributing] | [![i5] [about-image]] [about] |
+
 
 [website]: http://joola.io
+
+[architecture-doc]: https://github.com/joola/joola.io/wiki/Technical-architecture
+[talk-to-us]: https://github.com/joola/joola.io/wiki/Talk-to-us
+
+[about-image]: https://github.com/joola/joola.io/wiki/images/about.png
+[techdocs-image]: https://github.com/joola/joola.io/wiki/images/techdocs.png
+[setup-image]: https://github.com/joola/joola.io/wiki/images/setup.png
+[roadmap-image]: https://github.com/joola/joola.io/wiki/images/roadmap.png
+[contributing-image]: https://github.com/joola/joola.io/wiki/images/contributing.png
+
+[about]: https://github.com/joola/joola.io/wiki/joola.io-overview
+[techdocs]: https://github.com/joola/joola.io/wiki/Technical-documentation
+[setup]: https://github.com/joola/joola.io/wiki/Setting-up-joola.io
+[roadmap]: https://github.com/joola/joola.io/wiki/Product-roadmap
+[contributing]: https://github.com/joola/joola.io/wiki/Contributing
+

@@ -113,7 +113,7 @@ joola.dispatch.datasources.update(options, function(err, result) {
 
 ---
 
-####delete(options, [callback])###
+####validateRaw(options, [callback])###
 Deletes a data source described in `options`:
 - `name` of the data source to delete
 

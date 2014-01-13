@@ -3,7 +3,11 @@ Beacon is the framework's event collector. When we wish to store new data in joo
 A basic example looks something like this:
 ```js
   $(document).mousemove(function (event) {
-    joolaio.dispatch.beacon.insert('mousemove', {timestamp: new Date(), x: event.pageX, y: event.pageY});
+    joolaio.dispatch.beacon.insert('mousemove', {
+    	timestamp: new Date(),
+    	x: event.pageX,
+    	y: event.pageY
+		});
   });
 ```
 

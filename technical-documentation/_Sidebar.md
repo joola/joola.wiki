@@ -10,14 +10,14 @@
 - [[Walk-throughs]]
 
 **Subsystems**
-- [Core](subsystem:-core)
-- [Common](subsystem:-common)
-- [Dispatch](subsystem:-dispatch)
-- [Query](subsystem:-query)
-- [Beacon](subsystem:-beacon)
-- [Authentication](subsystem:-auth)
-- [Web Server](subsystem:-webserver)
-- [SDK](subsystem:-sdk)
+- [Core](Subsystem:-core)
+- [Common](Subsystem:-common)
+- [Dispatch](Subsystem:-dispatch)
+- [Query](Subsystem:-query)
+- [Beacon](Subsystem:-beacon)
+- [Authentication](Subsystem:-auth)
+- [Web Server](Subsystem:-webserver)
+- [SDK](Subsystem:-sdk)
 
 **The development process**
 - [Overview](development-process-overview)

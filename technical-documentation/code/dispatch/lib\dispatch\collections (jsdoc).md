@@ -4,7 +4,7 @@
 
 Provides organization management as part of user management.
 
- joola.io uses the concept of `organization` to bind users together into a groups. collections are logical business
+ joola.io uses the concept of `organization` to bind users together into a groups. Organizations are logical business
  entities and provide the developer/user with the ability to manage permissions and filters, based not only on users
  and roles, but also on an organization level.
 
@@ -17,18 +17,18 @@ Provides organization management as part of user management.
 
 
 ####list([callback])###
-Lists all defined collections:
+Lists all defined organizations:
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the list of configured collections.
+- `result` contains the list of configured organizations.
 
-Configuration elements participating: `config:authentication:collections`.
+Configuration elements participating: `config:authentication:organizations`.
 
 Events raised via `dispatch`: `orgs:list-request`, `orgs:list-done`
 
 ```js
-joola.dispatch.collections.list(function(err, result) {
+joola.dispatch.organizations.list(function(err, result) {
   console.log(err, result);
 }
 ```
@@ -44,12 +44,12 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the requested username.
 
-Configuration elements participating: `config:authentication:collections`.
+Configuration elements participating: `config:authentication:organizations`.
 
 Events raised via `dispatch`: `orgs:get-request`, `orgs:get-done`
 
 ```js
-joola.dispatch.collections.get('test-org', function(err, result) {
+joola.dispatch.organizations.get('test-org', function(err, result) {
   console.log(err, result);
 }
 ```
@@ -66,7 +66,7 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the newly added organization.
 
-Configuration elements participating: `config:authentication:collections`.
+Configuration elements participating: `config:authentication:organizations`.
 
 Events raised via `dispatch`: `orgs:add-request`, `orgs:add-done`
 
@@ -76,7 +76,7 @@ var options = {
   filter: 'Country=France'
 };
 
-joola.dispatch.collections.add(options, function(err, result) {
+joola.dispatch.organizations.add(options, function(err, result) {
   console.log(err, result);
 }
 ```
@@ -93,7 +93,7 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the updated organization.
 
-Configuration elements participating: `config:authentication:collections`.
+Configuration elements participating: `config:authentication:organizations`.
 
 Events raised via `dispatch`: `orgs:update-request`, `orgs:update-done`
 
@@ -103,7 +103,7 @@ var options = {
   _filter: 'Country=France'
 };
 
-joola.dispatch.collections.update(options, function(err, result) {
+joola.dispatch.organizations.update(options, function(err, result) {
   console.log(err, result);
 }
 ```
@@ -119,7 +119,7 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the deleted organization.
 
-Configuration elements participating: `config:authentication:collections`.
+Configuration elements participating: `config:authentication:organizations`.
 
 Events raised via `dispatch`: `orgs:delete-request`, `orgs:delete-done`
 
@@ -128,7 +128,7 @@ var options = {
   name: 'test-org'
 };
 
-joola.dispatch.collections.delete(options, function(err, result) {
+joola.dispatch.organizations.delete(options, function(err, result) {
   console.log(err, result);
 }
 ```

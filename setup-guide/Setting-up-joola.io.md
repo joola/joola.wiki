@@ -79,9 +79,8 @@ var joolaio = require('joola.io');
 joolaio.dispatch.query.fetch({
 		timeframe:'last_30_minutes',
 		interval: 'second',
-		realtime: true,
 		dimensions: [ 'timestamp'],
-		metrics: ['value'],
+		metrics: ['valueX', 'valueY'],
 		filter: null
 	}, function (err, message) {
 		console.log(err,message);
@@ -170,10 +169,11 @@ Let's start with a simple query:
 	var joolaio = require('joola.io');
 
 	joolaio.dispatch.query.fetch({
-			timeframe:'last_30_minutes', interval: 'second',
+			timeframe:'last_30_minutes',
+			interval: 'second',
 			realtime: true,
-			dimensions: [ 'timestamp'],
-			metrics: ['inamount', 'outamount', 'bccount','bc2mv'],
+			dimensions: ['timestamp'],
+			metrics: ['x', 'y'],
 			filter: null
 		}, function (err, message) {
 			console.log(err,message);

@@ -1,6 +1,6 @@
 <a name="top" />
 
-[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\prototypes\datatable**
+[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\prototypes\project**
 
 the open-source data analytics framework
 

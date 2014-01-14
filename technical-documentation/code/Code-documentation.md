@@ -25,28 +25,14 @@ Contains all modules/code shared across the framework.
 
 <code><a href="lib\common\watchers (jsdoc)">watchers</a></code>
 
-#### connectors
-
-
-
-
-<code><a href="lib\connectors\ga (jsdoc)">ga</a></code><code><a href="lib\connectors\index (jsdoc)">index</a></code><code><a href="lib\connectors\mssql (jsdoc)">mssql</a></code><code><a href="lib\connectors\mysql (jsdoc)">mysql</a></code><code><a href="lib\connectors\pg (jsdoc)">pg</a></code>
-
 #### dispatch
 
 
 
 
-<code><a href="lib\dispatch\beacon (jsdoc)">beacon</a></code><code><a href="lib\dispatch\datasources (jsdoc)">datasources</a></code><code><a href="lib\dispatch\datatables (jsdoc)">datatables</a></code><code><a href="lib\dispatch\dimensions (jsdoc)">dimensions</a></code><code><a href="lib\dispatch\etl (jsdoc)">etl</a></code><code><a href="lib\dispatch\index (jsdoc)">index</a></code><code><a href="lib\dispatch\logger (jsdoc)">logger</a></code><code><a href="lib\dispatch\metrics (jsdoc)">metrics</a></code>
+<code><a href="lib\dispatch\beacon (jsdoc)">beacon</a></code><code><a href="lib\dispatch\collections (jsdoc)">collections</a></code><code><a href="lib\dispatch\dimensions (jsdoc)">dimensions</a></code><code><a href="lib\dispatch\index (jsdoc)">index</a></code><code><a href="lib\dispatch\logger (jsdoc)">logger</a></code><code><a href="lib\dispatch\metrics (jsdoc)">metrics</a></code><code><a href="lib\dispatch\organizations (jsdoc)">organizations</a></code><code><a href="lib\dispatch\permissions (jsdoc)">permissions</a></code>
 
-<code><a href="lib\dispatch\organizations (jsdoc)">organizations</a></code><code><a href="lib\dispatch\permissions (jsdoc)">permissions</a></code><code><a href="lib\dispatch\query (jsdoc)">query</a></code><code><a href="lib\dispatch\roles (jsdoc)">roles</a></code><code><a href="lib\dispatch\system (jsdoc)">system</a></code><code><a href="lib\dispatch\test (jsdoc)">test</a></code><code><a href="lib\dispatch\users (jsdoc)">users</a></code>
-
-#### etl
-
-
-
-
-<code><a href="lib\etl\index (jsdoc)">index</a></code><code><a href="lib\etl\mongo (jsdoc)">mongo</a></code>
+<code><a href="lib\dispatch\projects (jsdoc)">projects</a></code><code><a href="lib\dispatch\query (jsdoc)">query</a></code><code><a href="lib\dispatch\roles (jsdoc)">roles</a></code><code><a href="lib\dispatch\system (jsdoc)">system</a></code><code><a href="lib\dispatch\test (jsdoc)">test</a></code><code><a href="lib\dispatch\users (jsdoc)">users</a></code>
 
 #### sdk
 

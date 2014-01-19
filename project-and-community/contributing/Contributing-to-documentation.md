@@ -7,7 +7,7 @@ We welcome contributors to the joola.io documentation with open arms - just as w
 Our main store of documentation is this wiki site.
 
 <a name="wiki" />
-## 1. Contributing to the wiki
+## Contributing to the wiki
 
 To make edits to the wiki, fork the repo (git://github.com/joola/joola.io.wiki.git), make edits and then submit a pull request.
 The wiki is powered by [Gollum] [gollum]: to date the best documentation we've found on using Gollum (particularly embedding code, generating sidebars etc.) is from the [Gollum Readme][gollum-readme].

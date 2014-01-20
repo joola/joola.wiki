@@ -32,14 +32,20 @@ $ ./node_modules/joola/bin/joola.io
 
 The above example installs joola.io into a new directory within `/opt`. joola.io is installed without any special permissions required for out-of-the-box setup.
 
-**Note about ports:** installing joola.io without root permissions will not allow it to open ports lower than 1024 for security reasons. The default port is set to 8080 so this should not be an issue. However, should you wish to use port 80 or other lower than 1024, please run joola.io with root privileges.
+**Note about ports:** installing joola.io without root permissions will not allow it to open ports lower than 1024 for security reasons. The default port is set to 8080 so this should not be an issue, however, should you wish to use port 80 or other lower than 1024, please run joola.io with root privileges.
 
 ### The demo
 Running joola.io for the first time with default configuration or by specifying the `--demo` switch loads joola.io with our demo. The demo tries to highlight the different
 aspects of joola.io and is a great asset as building blocks to your custom joola.io implementation.
 
+//TODO:
+Include link to more details about demo
+
 ### Where to start?
 Navigate your browser to `http://localhost:8080`. We have a welcome page made up especially for you and it will help you getting around.
+
+//TODO:
+Add call to action or another meaningful link.
 
 <a name="step2" />
 ## Step 2: Setup system configuration

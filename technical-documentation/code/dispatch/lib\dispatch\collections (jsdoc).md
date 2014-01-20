@@ -191,7 +191,7 @@ joola.collections.stats('dummyCollection', function(err, result) {
 ####maxdate(id, [key], [callback])###
 Gets a specific collection min date by id and optional key:
 - `id` of the collection to get min date for
-- `key' name of the column to check max date on
+- `key` name of the column to check max date on
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
@@ -213,7 +213,7 @@ joola.collections.maxdate('dummyCollection', function(err, result) {
 ####mindate(id, [key], [callback])###
 Gets a specific collection min date by id and optional key:
 - `id` of the collection to get min date for
-- `key' name of the column to check min date on
+- `key` name of the column to check min date on
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.

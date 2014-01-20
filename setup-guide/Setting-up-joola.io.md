@@ -11,7 +11,7 @@ Setting up joola.io is a five step process:
 <a name="step1" />
 ## Step 1: Install joola.io
 
-joola.io is developed using [NodeJS][NodeJS], therefore, *before starting* you'll need to install node as part of your environment.
+joola.io is developed using [NodeJS][NodeJS], therefore, **before starting** you'll need to install node as part of your environment.
 Moving on, you'll need to install [MongoDB][Mongo] and [Redis][Redis], these are used by the caching layer.
 
 Now that we have the pre-requisits done, let's get to the real deal:

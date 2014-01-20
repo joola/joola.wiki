@@ -19,6 +19,9 @@ Provides collection management as part of the framework data mapping.
 - [add](#add)
 - [update](#update)
 - [delete](#delete)
+- [stats](#stats)
+- [maxdate](#maxdate)
+- [mindate](#mindate)
 
 
 

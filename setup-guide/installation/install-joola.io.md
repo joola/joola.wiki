@@ -1,3 +1,5 @@
+[HOME](Home) > [SETUP GUIDE](setting-up-joola.io) > **STEP 1: Install joola.io**
+
 This is the complete installation guide for joola.io.
 
 ## Step 1: Pre-requisites

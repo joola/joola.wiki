@@ -20,7 +20,7 @@ $ [sudo] npm install joola.io -g
 $ joola.io --demo
 ```
 
-This will install `joola.io` as a global package on the machine. While this is a good solution for most developers, some wish to have side-by-side installations of joola.io running on the same box.
+This will install joola.io as a global package on the machine. While this is a good solution for most developers, some wish to have side-by-side installations of joola.io running on the same box.
 So, another option is to install a local copy of joola.io.
 ```bash
 $ [sudo] mkdir /opt/joola.io
@@ -34,38 +34,55 @@ The above example installs joola.io into a new directory within `/opt`. joola.io
 
 **Note about ports:** installing joola.io without root permissions will not allow it to open ports lower than 1024 for security reasons. The default port is set to 8080 so this should not be an issue. However, should you wish to use port 80 or other lower than 1024, please run joola.io with root privileges.
 
-### The demo
-Running joola.io for the first time with default configuration or by specifying the `--demo` switch loads joola.io with our demo. The demo tries to highlight the different
-aspects of joola.io and is a great asset as building blocks to your custom joola.io implementation.
+[Learn more about the pre-requisites and the installation process](installing-joola.io)
+
+#### The demo
+Running joola.io for the first time with default configuration or by specifying the `--demo` switch loads joola.io 
+with our demo. The demo highlights the different aspects of joola.io and is a great asset as building blocks to your 
+custom joola.io implementation.
+
+Navigate your browser to `http://localhost:8080`. We have a welcome page made up especially for you and it will help you getting around.
 
 [Learn more about the demo and how to use it](The-Demo)
-
-### Where to start?
-Navigate your browser to `http://localhost:8080`. We have a welcome page made up especially for you and it will help you getting around.
 
 <a name="step2" />
 ## Step 2: Setup system configuration
 By now you have joola.io installed and running. Make sure you take a look at the Demo Welcome Page, it should offer a good place to start.
 Configuring the system can be done in two ways, directly editing the JSON configuration file, or by using the management interface, choose your flavor.
 
+[Setup your System now!](setting-up-the-system)
+
 #### Interfaces
 //TODO: TBC
+
+[Setup your Interfaces now!](setting-up-the-system)
 
 #### Stores
 //TODO: TBC
 
-#### Authentication
-//TODO: TBC
+[Setup your Stores now!](setting-up-the-system)
 
-[Setup your System now!](setting-up-the-system)
+#### Authentication
+joola.io is a secure framework. Accessing the framework can only be done by pre-defined and allowed users and every action 
+carried out by the system must have a security context associated with it, i.e. which user has asked for the action.
+It is possible to allow `anonymous` access, but this is turned off by default.
+
+The framework ships with a pre-configured user `admin` and the default password of `admin`. We recommend changing the
+ default password after the first login. 
+ 
+>
+**NOTE**: Future versions of joola.io will not allow external login to the system until the default username/password
+ are changed as a security measure.
+
+[Setup your Authentication now!](setting-up-the-system)
 
 <a name="step3" />
 ## Step 3: Define your collections
-joola.io is all about providing insight from your data, but in order to do so it needs to know a few things about your data, you need to describe it for joola.io.
+joola.io is all about providing insight based on your data, but in order to do so it needs to know a few things about 
+your data, you need to describe it for joola.io.
 During this process we'll define collections, dimensions and metrics. Having these defintions allows us to categorize, correlate and map your data into meaningful insight.
 
-#### Collections
-Collections are used to store *documents*. Collections describe the document, its dimensions, 
+**Collections** are used to store *documents*. Collections describe the document, its dimensions, 
 metrics and other descriptive information and guidelines on how to process the documents into meaningful insight. 
 
 Here's a simple example of creating a new collection:
@@ -103,6 +120,8 @@ Feeding joola.io with data is very easy! We include the Client SDK as a library 
 ```
 That's it, your data is in joola.io, that's all it takes.
 
+[Setup Your First Event now!](your-first-event)
+
 <a name="step5" />
 ## Step 5: Visualize your data!
 Now comes the cool part, taking the data we gathered and drawing it on a canvas in different shapes and forms.
@@ -123,9 +142,13 @@ Let's start with a simple query:
 ```
 This will print out a JSON structure full with documents meeting the criteria.
 
+[Create your first visualization](your-first-visualization)
+
 ## Setup is complete!
 
 You now have joola.io setup, configured and running!
+
+[Learn more about using joola.io](using-joola.io)
 
 [NodeJS]: http://nodejs.org
 [Mongo]: http://mongodb.org

@@ -1,11 +1,11 @@
-[HOME](Home) > [USING](using-joola.io) > **JOOLA.IO VIA CODE**
+[HOME](Home) > [USING](using-joola.io) > **JOOLA.IO VIA SDK**
 
-joola.io offers a complete SDK written in Javascript. In order to use the SDK, you will first need to include it in 
-either a webpage or a NodeJS package.
+joola.io offers a complete SDK written in Javascript. 
 
 ## Step 1: Include/require the SDK
+In order to use the SDK, you will first need to include it in either a webpage or a NodeJS package.
 
-#### Including joola.io SDK in webpage
+#### Including joola.io SDK in a Webpage
 ```html
 <script src="/joola.io.js"></script>
 

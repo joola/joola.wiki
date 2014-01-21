@@ -4,8 +4,8 @@ Setting up joola.io is a five step process:
 
 1. [Install joola.io](#step1)
 2. [Setup system configuration](#step2)
-3. [Configure data stores](#step3)
-4. [Define dimensions/metrics and other content](#step4)
+3. [Define your collections](#step3)
+4. [Send your data](#step4)
 5. [Visualize your data!](#step5)
 
 <a name="step1" />
@@ -53,7 +53,13 @@ Configuring the system can be done in two ways, directly editing the JSON config
 [Setup your System now!](setting-up-the-system)
 
 #### Interfaces
-//TODO: TBC
+joola.io exposes several public interfaces which may be accessible by the developer and/or users.
+
+The **Web Server** interface provides the system's UI and provides API endpoints for managing the system on all of 
+its aspects.  
+The **Beacon** interface exposes a set of API endpoints for storing and managing data within joola.io.    
+Lastly, the **REPL** interface provides a `read–eval–print loop` that allows developers to debug joola.io in realtime
+ in case needed. 
 
 [Setup your Interfaces now!](setting-up-the-system)
 
@@ -70,10 +76,6 @@ It is possible to allow `anonymous` access, but this is turned off by default.
 The framework ships with a pre-configured user `admin` and the default password of `admin`. We recommend changing the
  default password after the first login. 
  
->
-**NOTE**: Future versions of joola.io will not allow external login to the system until the default username/password
- are changed as a security measure.
-
 [Setup your Authentication now!](setting-up-the-system)
 
 <a name="step3" />

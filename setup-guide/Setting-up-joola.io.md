@@ -18,7 +18,7 @@ Now that we have the pre-requisits done, let's get to the real deal:
 ```bash
 $ [sudo] npm install joola.io -g
 $ joola.io --demo
-```
+``` 
 
 This will install joola.io as a global package on the machine. While this is a good solution for most developers, some wish to have side-by-side installations of joola.io running on the same box.
 So, another option is to install a local copy of joola.io.

@@ -34,7 +34,7 @@ The above example installs joola.io into a new directory within `/opt`. joola.io
 
 **Note about ports:** installing joola.io without root permissions will not allow it to open ports lower than 1024 for security reasons. The default port is set to 8080 so this should not be an issue. However, should you wish to use port 80 or other lower than 1024, please run joola.io with root privileges.
 
-[Learn more about the pre-requisites and the installation process](installing-joola.io)
+[Learn more about the pre-requisites and the installation process](install-joola.io)
 
 #### The demo
 Running joola.io for the first time with default configuration or by specifying the `--demo` switch loads joola.io 
@@ -50,8 +50,6 @@ Navigate your browser to `http://localhost:8080`. We have a welcome page made up
 By now you have joola.io installed and running. Make sure you take a look at the Demo Welcome Page, it should offer a good place to start.
 Configuring the system can be done in two ways, directly editing the JSON configuration file, or by using the management interface, choose your flavor.
 
-[Setup your System now!](setting-up-the-system)
-
 #### Interfaces
 joola.io exposes several public interfaces which may be accessible by the developer and/or users.
 
@@ -60,8 +58,6 @@ its aspects.
 The **Beacon** interface exposes a set of API endpoints for storing and managing data within joola.io.    
 Lastly, the **REPL** interface provides a `read–eval–print loop` that allows developers to debug joola.io in realtime
  in case needed. 
-
-[Setup your Interfaces now!](setting-up-the-system)
 
 #### Stores
 joola.io needs uses different stores for its operation, these range from a redis store for configuration to a mongodb
@@ -86,8 +82,6 @@ redis.
   }
 ```
 
-[Setup your Stores now!](setting-up-the-system)
-
 #### Authentication
 joola.io is a secure framework. Accessing the framework can only be done by pre-defined and allowed users and every action 
 carried out by the system must have a security context associated with it, i.e. which user has asked for the action.
@@ -96,7 +90,7 @@ It is possible to allow `anonymous` access, but this is turned off by default.
 The framework ships with a pre-configured user `admin` and the default password of `admin`. We recommend changing the
  default password after the first login. 
  
-[Setup your Authentication now!](setting-up-the-system)
+[Setup your System now!](setting-up-the-system)
 
 <a name="step3" />
 ## Step 3: Define your collections

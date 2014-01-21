@@ -16,7 +16,7 @@ All the wiki documentation is stored in Markdown format. Good tools for editing 
 We also like [Sublime Text] (http://www.sublimetext.com/).
 
 <a name="jsdoc" />
-## 2. Contributing to Code Documentation (jsdoc) 
+## 2. Contributing to Code Documentation
 
 To make edits to the code documentation (jsdoc), for the code repo (git://github.com/joola/joola.io.git), 
 make edits to the jsdoc comments in the code files located under `lib` and then submit a pull request.

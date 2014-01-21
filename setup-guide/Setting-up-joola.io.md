@@ -55,7 +55,7 @@ Configuring the system can be done in two ways, directly editing the JSON config
 #### Interfaces
 joola.io exposes several public interfaces which may be accessible by the developer and/or users.
 
-The **Web Server** interface provides the system's UI and provides API endpoints for managing the system on all of 
+The **Web Server** interface provides the system's UI and API endpoints for managing the system on all of 
 its aspects.  
 The **Beacon** interface exposes a set of API endpoints for storing and managing data within joola.io.    
 Lastly, the **REPL** interface provides a `read–eval–print loop` that allows developers to debug joola.io in realtime
@@ -64,7 +64,27 @@ Lastly, the **REPL** interface provides a `read–eval–print loop` that allows
 [Setup your Interfaces now!](setting-up-the-system)
 
 #### Stores
-//TODO: TBC
+joola.io needs uses different stores for its operation, these range from a redis store for configuration to a mongodb
+ database used by the caching layer.
+
+As you can see from the default configuration shown below, all settings assume `localhost` is running mongodb and 
+redis.
+
+```js
+  {
+    "config": {"redis": {"host": "localhost", "port": 6379, "db": 0, "pass": null }},
+    "dispatch": {"redis": {"host": "localhost", "port": 6379, "db": 1, "pass": null}},
+    "socketio": {"redis": {"host": "localhost", "port": 6379, "db": 2, "pass": null}},
+    "runtime": {"redis": {"host": "localhost", "port": 6379, "db": 3, "pass": null}},
+    "stats": {"mongo": {"host": "localhost", "port": 27017, "user": null, "password": null, "db": "stats"}},
+    "logger": {
+      "mongo": {"level": "trace", "host": "localhost", "port": 27017, "user": null, "password": null, "db": "logger"},
+      "file": {"level": "trace", "path": "/tmp/joola.io/"}
+    },
+    "beacon": {"mongo": {"host": "localhost", "port": 27017, "user": null, "password": null, "db": "beacon"}},
+    "cache": {"mongo": {"host": "localhost", "port": 27017, "user": null, "password": null, "db": "cache"}}
+  }
+```
 
 [Setup your Stores now!](setting-up-the-system)
 
@@ -143,6 +163,24 @@ Let's start with a simple query:
 		});
 ```
 This will print out a JSON structure full with documents meeting the criteria.
+
+We can also use the above query to draw a timeline visualization of data.
+
+```js
+	var joolaio = require('joola.io');
+  var query = {
+                timeframe:'last_30_minutes',
+                interval: 'second',
+                realtime: true,
+                dimensions: ['timestamp'],
+                metrics: ['x', 'y'],
+                filter: null
+              };
+              
+	$('<div></div>').Timeline({query: query}).appendTo('body');
+		});
+```
+
 
 [Create your first visualization](your-first-visualization)
 

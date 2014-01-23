@@ -13,6 +13,19 @@ Among the main features and benefits the SDK offers:
 - Securely use from anywhere on any device
 - Extend the SDK with your own logic, flow and visualizations
 
+## Concepts
+
+#### Asynchronous 
+
+#### Events Driven
+
+#### Flow
+
+#### Global variables
+
+#### Performance
+
+
 ## Using The SDK
 
 [Learn more about using the SDK](joola.io-sdk)

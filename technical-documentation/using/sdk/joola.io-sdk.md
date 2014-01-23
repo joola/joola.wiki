@@ -1,4 +1,4 @@
-[HOME](Home) > [USING](using-joola.io) > **JOOLA.IO SDK**
+[HOME](Home) > [TECHNICAL DOCUMENTATION](technical-documentation) > [USING](using-joola.io) > **JOOLA.IO SDK**
 
 joola.io offers a complete SDK written in Javascript. 
 

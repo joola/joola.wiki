@@ -28,7 +28,7 @@ Among the main features and benefits the SDK offers:
 
 ## Using The SDK
 
-[Learn more about using the SDK](joola.io-sdk)
+[Learn more about using the SDK](using-the-sdk)
 
 ## Authentication
 

@@ -12,12 +12,12 @@
 **Subsystems**
 - [Core](Subsystem-core)
 - [Common](Subsystem-common)
-- [Dispatch](Subsystem-dispatch)
+- [Dispatch](The-Dispatch-Subsystem)
 - [Query](Subsystem-query)
-- [Beacon](Subsystem-beacon)
+- [Beacon](The-Beacon-Subsystem)
 - [Authentication](Subsystem-auth)
 - [Web Server](Subsystem-webserver)
-- [SDK](Subsystem-sdk)
+- [SDK](The-SDK-Subsystem)
 
 **The development process**
 - [Overview](development-process-overview)

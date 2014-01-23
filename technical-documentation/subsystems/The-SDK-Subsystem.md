@@ -30,6 +30,16 @@ Among the main features and benefits the SDK offers:
 
 [Learn more about using the SDK](using-the-sdk)
 
-## Authentication
+## Data Management
 
-[Learn more about Authentication](authentication)
+#### Querying Data
+
+#### Visualizing Data
+
+#### Embedding
+
+## Framework Management
+
+## Extending
+
+[Learn more about Extending the SDK](extending-the-sdk)

@@ -154,7 +154,7 @@ joola.dispatch.users.delete(options, function(err, result) {
 
 ---
 
-####authenticate(username, password)###
+####verifyAPIToken(username, password)###
 Authenticates a user given username/password
 - `username` contains username to authenticate
 - `password` contains plain password for comparison to stored hash

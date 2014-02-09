@@ -34,13 +34,6 @@ Contains all modules/code shared across the framework.
 
 <code><a href="lib\dispatch\permissions (jsdoc)">permissions</a></code><code><a href="lib\dispatch\query (jsdoc)">query</a></code><code><a href="lib\dispatch\roles (jsdoc)">roles</a></code><code><a href="lib\dispatch\system (jsdoc)">system</a></code><code><a href="lib\dispatch\test (jsdoc)">test</a></code><code><a href="lib\dispatch\users (jsdoc)">users</a></code>
 
-#### sdk
-
-
-
-
-<code><a href="lib\sdk\browser (jsdoc)">browser</a></code><code><a href="lib\sdk\index (jsdoc)">index</a></code>
-
 #### webserver
 
 

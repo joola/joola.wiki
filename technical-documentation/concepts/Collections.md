@@ -3,9 +3,11 @@
 Collections are used to store *documents* and they also contain metadata to describe the document, its dimensions,
 metrics and other descriptive information and guidelines on how to process the documents into meaningful insight.
 
+>
 Collections belong to *organizations*, an organization may have as many collections as wished.
 Only users that belong to that organization can access its collections and only users with the correct roles and permissions can add, modify and delete collections.
 If a collection is not specified when using the SDK, then the current user's organization is assumed and used.
+[Learn more](lib\\dispatch\\collections (jsdoc)).
 
 A collection has a minimum set of required attributes to describe it.
 
@@ -180,5 +182,5 @@ joolaio.beacon.insert('dummy-adhoc-meta-collection', doc, function(err) {
 
 You'll notice that the `ipaddress` dimension is marked with the correct key, name and datatype. You can of course do the same with metrics.
 
-[Learn more about setting up collections](Setting-up-collections)
+[Learn more about setting up collections](lib\\dispatch\\collections (jsdoc))
 

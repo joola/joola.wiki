@@ -54,7 +54,7 @@ joolaio.beacon.insert(collection, documents, function(err, pushedDocument){
 
 This will result with the collection having 100 documents pushed into it, each document has a different value (based on the `i`).
 
-### Pushing a Types Document
+### Pushing a Typed Document
 As you've learned under the [collection meta data](collection-meta-data) topic, collections describe the data stored. 
 You have a few ways to create and manage collections, `typed collections` are a good choice if you wish to describe the data yourself.
 
@@ -64,8 +64,8 @@ var collection = 'collection-name';
 var document = {
   timestamp: new Date(),
   attribute: 'This is an attribute',
-  value: {key:value, type:string, value:123}
-  value2: 123
+  value: {key: value, type: string, value: 123}
+  value2: {key: value2, name: 'Another Value', aggregation: 'avg', value: 123, prefix: 'avg.' decimals: 2}
 };
 
 joolaio.beacon.insert(collection, document, function(err, pushedDocument){
@@ -75,6 +75,8 @@ joolaio.beacon.insert(collection, document, function(err, pushedDocument){
   console.log('Document saved', pushedDocument);
 });
 ```
-The above will result with the meta data for value now be marked as `type=string` and ensure it is handled as a dimension, rather than a metric.
 
+The above will result with the meta data for value now be marked as `type=string` and ensure it is handled as a dimension, rather than a metric.
+The metric `value2` is described with specific requirements for average and prefix.
+ 
 [**Learn more about collections, dimensions and metrics**](collections)

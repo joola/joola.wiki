@@ -20,7 +20,7 @@ Each of the sub-systems listed in the figure shown above has a dedicated topic i
 
 You can access the framework's stack in several ways, be it directly on the server console or via the Javascript SDK's. For specific details and tutorials, please refer to the [[Technical-Documentation]] where these are covered. 
 
-[**Learn more about the stack**](technical-documentation#subsystems)
+[**Learn more about the stack**](subsystems)
 
 ## Cache Stores
 joola.io uses 3rd party, reliable software to act as its cache store. We aim to support multiple, different store types to allow developers and users more flexibility, but for now our main and only cache store is [MongoDB][mongodb].
@@ -59,7 +59,7 @@ joolaio.init({host: 'http://localhost:8080', APIToken: '12345'}, function(err) {
 
 We now have a new collection defined with the name `collection-name` and it contains a single document (described above).
 
-[**Learn more about beacon and pushing your data**](install-joola.io)
+[**Learn more about beacon and pushing your data**](pushing-data)
 
 ## Consuming Analytics and Visualization
 ```js
@@ -87,7 +87,7 @@ joolaio.init({host: 'http://localhost:8080', APIToken: '12345'}, function(err) {
 
 At the end of the script execution we'll have a document collection (of a single document) with the sum of `123`.
 
-[**Learn more about data analytics and visualizations**](install-joola.io)
+[**Learn more about data analytics and visualizations**](analytics-and-visualizations)
 
 
 [nodejs]: http://nodejs.org

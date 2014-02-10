@@ -2,26 +2,12 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\collections**
 
-Provides collection management as part of the framework data mapping.
-
  joola.io uses the concept of `collections` to organize documents into logical sections.
- Collections include definitions on metrics, dimensions and other attributes. that instruct joola.io on how to
- translate the collection's data into insight
+ [[Collections]] include definitions on metrics, dimensions and other attributes. that instruct joola.io on how to
+ translate the collection's data into meaningful insight.
 
- Collections are part of the [Dispatch sub-system]() and can be access from both the server and client side, via
- `joolaio.collections`.
-
-  For more information about collections, please refer to this [section]()
-  For additional information about the `dispatch` subsystem, please see this [section]()
-
-- [list](#list)
-- [get](#get)
-- [add](#add)
-- [update](#update)
-- [delete](#delete)
-- [stats](#stats)
-- [maxdate](#maxdate)
-- [mindate](#mindate)
+ Collections are part of the [Dispatch sub-system](the-dispatch-subsystem) and can be access from both the server and client side, via
+ `joola.collections`.
 
 
 

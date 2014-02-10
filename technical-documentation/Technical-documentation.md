@@ -33,9 +33,9 @@ This section describes the process and protocols we use throughout the developme
 
 - [The development process](development-process-overview)
 - [Testing](development-testing)
-- [Building](development-building)
+- [Code Style](code-style-guidelines)
 - [Versioning](development-versioning)
-- [Release and publish](build-overview)
+- [Release and publish](software-release-process)
 - [[Contributing]]
 - [Roadmap](product-roadmap)
 

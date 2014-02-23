@@ -11,29 +11,3 @@ Provides system usage statistics for the management portal
 
 
 
-####statsEvents()###
-Lists all stat events from redis
-
-Configuration elements participating: `config:datasources`.
-
-Events raised via `stats`: `stats:events`
-
-```js
-joola.stats.statsEvents();
-```
-
-
----
-
-####incr([key], [callback])###
-Increments a redis stats key
-
-```js
-joola.stats.incr(key, function(value) {
- console.log(value);
-});
-```
-
-
----
-

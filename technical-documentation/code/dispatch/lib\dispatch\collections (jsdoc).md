@@ -140,7 +140,7 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the deleted collection.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:workspaces`.
 
 Events raised via `dispatch`: `collections:delete-request`, `collections:delete-done`
 

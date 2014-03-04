@@ -1,12 +1,12 @@
 <a name="top" />
 
-[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\organizations**
+[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\workspaces**
 
-Provides organization management as part of user management.
+Provides workspace management as part of user management.
 
- joola.io uses the concept of `organization` to bind users together into a groups. Organizations are logical business
+ joola.io uses the concept of `workspace` to bind users together into a groups. workspaces are logical business
  entities and provide the developer/user with the ability to manage permissions and filters, based not only on users
- and roles, but also on an organization level.
+ and roles, but also on an workspace level.
 
 - [list](#list)
 - [get](#get)
@@ -17,18 +17,18 @@ Provides organization management as part of user management.
 
 
 ####list([callback])###
-Lists all defined organizations:
+Lists all defined workspaces:
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the list of configured organizations.
+- `result` contains the list of configured workspaces.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:authentication:workspaces`.
 
 Events raised via `dispatch`: `orgs:list-request`, `orgs:list-done`
 
 ```js
-joola.dispatch.organizations.list(function(err, result) {
+joola.dispatch.workspaces.list(function(err, result) {
   console.log(err, result);
 }
 ```
@@ -38,18 +38,18 @@ joola.dispatch.organizations.list(function(err, result) {
 
 ####get(name, [callback])###
 Gets a specific user by username:
-- `name` of the organization
+- `name` of the workspace
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the requested username.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:authentication:workspaces`.
 
 Events raised via `dispatch`: `orgs:get-request`, `orgs:get-done`
 
 ```js
-joola.dispatch.organizations.get('test-org', function(err, result) {
+joola.dispatch.workspaces.get('test-org', function(err, result) {
   console.log(err, result);
 }
 ```
@@ -59,14 +59,14 @@ joola.dispatch.organizations.get('test-org', function(err, result) {
 
 ####add(options, [callback])###
 Adds a new data source described in `options`:
-- `name` of the new organization
-- `filter` to apply on organization members.
+- `name` of the new workspace
+- `filter` to apply on workspace members.
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the newly added organization.
+- `result` contains the newly added workspace.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:authentication:workspaces`.
 
 Events raised via `dispatch`: `orgs:add-request`, `orgs:add-done`
 
@@ -76,7 +76,7 @@ var options = {
   filter: 'Country=France'
 };
 
-joola.dispatch.organizations.add(options, function(err, result) {
+joola.dispatch.workspaces.add(options, function(err, result) {
   console.log(err, result);
 }
 ```
@@ -86,14 +86,14 @@ joola.dispatch.organizations.add(options, function(err, result) {
 
 ####update(options, [callback])###
 Updates an existing user described in `options`:
-- `name` name of the organization (cannot be updated).
-- `_filter` filter to be applied on organization's members.
+- `name` name of the workspace (cannot be updated).
+- `_filter` filter to be applied on workspace's members.
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the updated organization.
+- `result` contains the updated workspace.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:authentication:workspaces`.
 
 Events raised via `dispatch`: `orgs:update-request`, `orgs:update-done`
 
@@ -103,7 +103,7 @@ var options = {
   _filter: 'Country=France'
 };
 
-joola.dispatch.organizations.update(options, function(err, result) {
+joola.dispatch.workspaces.update(options, function(err, result) {
   console.log(err, result);
 }
 ```
@@ -112,14 +112,14 @@ joola.dispatch.organizations.update(options, function(err, result) {
 ---
 
 ####delete(options, [callback])###
-Deletes an organization described in `options`:
-- `name` of the organization to delete
+Deletes an workspace described in `options`:
+- `name` of the workspace to delete
 
 The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
-- `result` contains the deleted organization.
+- `result` contains the deleted workspace.
 
-Configuration elements participating: `config:authentication:organizations`.
+Configuration elements participating: `config:authentication:workspaces`.
 
 Events raised via `dispatch`: `orgs:delete-request`, `orgs:delete-done`
 
@@ -128,7 +128,7 @@ var options = {
   name: 'test-org'
 };
 
-joola.dispatch.organizations.delete(options, function(err, result) {
+joola.dispatch.workspaces.delete(options, function(err, result) {
   console.log(err, result);
 }
 ```

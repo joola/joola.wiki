@@ -1,6 +1,6 @@
 <a name="top" />
 
-[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\prototypes\metric**
+[HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\alerts**
 
 the open-source data analytics framework
 

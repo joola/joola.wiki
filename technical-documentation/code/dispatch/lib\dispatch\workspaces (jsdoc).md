@@ -23,9 +23,9 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the list of configured workspaces.
 
-Configuration elements participating: `config:authentication:workspaces`.
+Configuration elements participating: `config:workspaces`.
 
-Events raised via `dispatch`: `orgs:list-request`, `orgs:list-done`
+Events raised via `dispatch`: `workspaces:list-request`, `workspaces:list-done`
 
 ```js
 joola.dispatch.workspaces.list(function(err, result) {
@@ -44,12 +44,12 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the requested username.
 
-Configuration elements participating: `config:authentication:workspaces`.
+Configuration elements participating: `config:workspaces`.
 
-Events raised via `dispatch`: `orgs:get-request`, `orgs:get-done`
+Events raised via `dispatch`: `workspaces:get-request`, `workspaces:get-done`
 
 ```js
-joola.dispatch.workspaces.get('test-org', function(err, result) {
+joola.dispatch.workspaces.get('test-workspace', function(err, result) {
   console.log(err, result);
 }
 ```
@@ -66,13 +66,13 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the newly added workspace.
 
-Configuration elements participating: `config:authentication:workspaces`.
+Configuration elements participating: `config:workspaces`.
 
-Events raised via `dispatch`: `orgs:add-request`, `orgs:add-done`
+Events raised via `dispatch`: `workspaces:add-request`, `workspaces:add-done`
 
 ```js
 var options = {
-  name: 'test-org',
+  name: 'test-workspace',
   filter: 'Country=France'
 };
 
@@ -93,13 +93,13 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the updated workspace.
 
-Configuration elements participating: `config:authentication:workspaces`.
+Configuration elements participating: `config:workspaces`.
 
-Events raised via `dispatch`: `orgs:update-request`, `orgs:update-done`
+Events raised via `dispatch`: `workspaces:update-request`, `workspaces:update-done`
 
 ```js
 var options = {
-  name: 'test-org',
+  name: 'test-workspace',
   _filter: 'Country=France'
 };
 
@@ -119,13 +119,13 @@ The function calls on completion an optional `callback` with:
 - `err` if occured, an error object, else null.
 - `result` contains the deleted workspace.
 
-Configuration elements participating: `config:authentication:workspaces`.
+Configuration elements participating: `config:workspaces`.
 
-Events raised via `dispatch`: `orgs:delete-request`, `orgs:delete-done`
+Events raised via `dispatch`: `workspaces:delete-request`, `workspaces:delete-done`
 
 ```js
 var options = {
-  name: 'test-org'
+  name: 'test-workspace'
 };
 
 joola.dispatch.workspaces.delete(options, function(err, result) {

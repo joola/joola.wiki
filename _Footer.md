@@ -1,5 +1,3 @@
-***
-
 [[Home]] *|* [[About|joola.io-overview]] *|*
 [[Project|project-and-community]] *|*
 [[Setup Guide|Setting-up-joola.io]] *|*

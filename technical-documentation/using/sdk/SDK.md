@@ -1,8 +1,8 @@
 [HOME](Home) > **SDK**
 
-joola.io arrives with a full Client Software Development Kit (SDK) designed to allow developers to easily connect, manage, push and consume data from joola.io
+joola.io arrives with a full Client [Software Development Kit (SDK)](http://github.com/joola/joola.io.sdk) designed to allow developers to easily connect, manage, push and consume data from joola.io
 
-The following section covers the different aspects of the SDK and its usage. 
+The following sections cover the different aspects of the SDK and its usage. 
 
 - [Getting and using the SDK](using-the-sdk)
 - [Security and Authentication](security-and-authentication)
@@ -11,7 +11,6 @@ The following section covers the different aspects of the SDK and its usage.
 - [Collections and meta data](collections)
 - [Manage Organizations, users and roles](user-management)
 - [System health and stats](system-health)
+- [**Complete API documentation**](sdk-api-documentation)
 
-- [Complete API documentation](sdk-api-documentation)
-
-Also, make sure you check our [examples](examples) and [workshops](workshops)
+Also, make sure you check our [**examples**](examples) and [**workshops**](workshops).

@@ -2,15 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\collections**
 
- joola.io uses the concept of `collections` to organize documents into logical sections.
- [[Collections]] include definitions on metrics, dimensions and other attributes. that instruct joola.io on how to
- translate the collection's data into meaningful insight.
-
- Collections are part of the [Dispatch sub-system](the-dispatch-subsystem) and can be access from both the server and client side, via
- `joola.collections`.
-
-
-
 ####list([callback])###
 Lists all defined collections:
 

@@ -2,20 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\workspaces**
 
-Provides workspace management as part of user management.
-
- joola.io uses the concept of `workspace` to bind users together into a groups. workspaces are logical business
- entities and provide the developer/user with the ability to manage permissions and filters, based not only on users
- and roles, but also on an workspace level.
-
-- [list](#list)
-- [get](#get)
-- [add](#add)
-- [update](#update)
-- [delete](#delete)
-
-
-
 ####list([callback])###
 Lists all defined workspaces:
 

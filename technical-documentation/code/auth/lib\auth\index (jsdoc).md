@@ -2,12 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\auth\index**
 
-Provides authentication functionality across the framework.
-
- The `auth` module and middleware manages the entire flow relating to authentication, for example: login and token validation.
-
-
-
 ###Members
 
 `whitelist_extensions` holds the list of whitelisted file extensions. These will be treated as static files and access to them will be allowed.

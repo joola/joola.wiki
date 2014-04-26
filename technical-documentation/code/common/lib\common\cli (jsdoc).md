@@ -2,15 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\common\cli**
 
-Provides CLI functionality and management for the runtime.
-
- When joola.io is executed, it can be started with arguments, and it is required to parse them and combine
- with the runtime logic. The following module is designed for this purpose. It contains the usage message and a function
- to process the arguments passed (if anything is needed).
- Some arguments made cause the runtime to exit immediately after serving the response, for example --version which will
- cause the runtime to print out the version number and stop execution.
-
-
 ####_message()###
 Provides the usage template to return when using --help
 

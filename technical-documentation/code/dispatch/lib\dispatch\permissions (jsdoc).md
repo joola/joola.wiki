@@ -2,19 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\dispatch\permissions**
 
-Provides permission management as part of user management.
-
- joola.io uses the concept of `permissions` to bind permissions together into a groups and then assign to a user. permissions are logical
- entities and provide the developer/user with the ability to manage permissions in a granular fashion while allowing overlap.
-
-- [list](#list)
-- [get](#get)
-- [add](#add)
-- [update](#update)
-- [delete](#delete)
-
-
-
 ####list([callback])###
 Lists all defined permissions:
 

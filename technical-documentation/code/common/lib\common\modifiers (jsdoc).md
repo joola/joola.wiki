@@ -2,12 +2,6 @@
 
 [HOME](Home) > [[TECHNICAL DOCUMENTATION]] > [[CODE DOCUMENTATION]] > **lib\common\modifiers**
 
-Includes different prototype modifiers used by joola.io
-
- joola.io requires some additional support for prototype modification, for example, extending Date to support format.
-
-
-
 ####Date.prototype.format(formatString)###
 Modifies Date to support formatting
 

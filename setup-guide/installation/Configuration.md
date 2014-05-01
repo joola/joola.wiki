@@ -86,7 +86,12 @@ stores:
       host: lab03
  
 # Environment variable
+# Set Redis host to `lab04`
 $ export JOOLA_STORE_CONFIG_REDIS_HOST=lab04
+# Set MongoDB DSN
+$ export JOOLA_STORE_DISPATCH_STOMP_DSN=stomp://guest:guest@127.0.0.1:61613
+# Set Stomp DSN
+$ export JOOLA_STORE_CACHE_MONGO_DSN=mongodb://localhost:27017/cache
 
 # Then running with 
 $ node joola.io --store:cache:mongodb:host=lab05

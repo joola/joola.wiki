@@ -33,9 +33,5 @@ In the long run, all of these modifiers will go away and be replaced with task/c
 ## Common Modules
 Below is a complete list of `common` modules:
 
-
-
- <code><a href="lib\common\benchmark (jsdoc)">benchmark</a></code>  <code><a href="lib\common\cli (jsdoc)">cli</a></code>  <code><a href="lib\common\config (jsdoc)">config</a></code>  <code><a href="lib\common\domain (jsdoc)">domain</a></code>  <code><a href="lib\common\events (jsdoc)">events</a></code>  <code><a href="lib\common\geoip (jsdoc)">geoip</a></code>  <code><a href="lib\common\globals (jsdoc)">globals</a></code>  <code><a href="lib\common\index (jsdoc)">index</a></code> 
-
- <code><a href="lib\common\logger (jsdoc)">logger</a></code>  <code><a href="lib\common\memory (jsdoc)">memory</a></code>  <code><a href="lib\common\modifiers (jsdoc)">modifiers</a></code>  <code><a href="lib\common\mongo (jsdoc)">mongo</a></code>  <code><a href="lib\common\redis (jsdoc)">redis</a></code>  <code><a href="lib\common\repl (jsdoc)">repl</a></code>  <code><a href="lib\common\state (jsdoc)">state</a></code>  <code><a href="lib\common\watchers (jsdoc)">watchers</a></code> 
+[##INSERTSTRUCTURE_COMMON##]
 

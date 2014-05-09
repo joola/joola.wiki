@@ -647,7 +647,6 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
         {
           "username": "newuser",
           "displayName": "new user",
-          "filter": [],
           "roles": ["user"]
         }
 

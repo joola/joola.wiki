@@ -253,6 +253,43 @@ Having multiple workspaces is the corner-stone for joola.io's multi-tenancy.
 
         { "message": "workspace [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
+# Group Collections
+Notes related resources of the **Collections API**
+
+## Collections [/collections/{workspace}{?APIToken}]
+
+### Collection Structure
+| Field        | Type   | Description                             |
+|:-------------|:-------|:----------------------------------------|
+| key          | string | Collection unique key.                  |
+| name         | string | A nice display name for the Collection. |
+| description  | string | Collection description.                 |
+
++ Parameters
+    + workspace (optional, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### List all Workspaces [GET]
++ Response 200 (application/json)
+
+        [
+          {
+            "key": "_test",
+            "description": "Workspace for internal joola.io tests",
+            "name": "joola.io Framework Tests"
+          },
+          {
+            "key": "_stats",
+            "description": "Stores internal statistics of joola.io",
+            "name": "Internal Stats"
+          },
+          {
+            "key": "demo",
+            "description": "A starter/playground workpsace",
+            "name": "Demo Workspace"
+          }
+        ]
+
 # Group Roles
 joola.io uses `Roles` to assign `Permissions` to `Users`.
 
@@ -290,41 +327,60 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 ### List all Roles [GET]
 + Response 200 (application/json)
 
-        {
-          "root": {
+        [
+          {
             "key": "root",
+            "filter": [],
             "permissions": [
               "access_system",
               "manage_system",
               "manage_users",
               "beacon_insert",
-              "query_fetch"
-            ],
-            "filter": []
+              "query_fetch",
+              "workspaces:list",
+              "workspaces:get",
+              "workspaces:add",
+              "workspaces:patch",
+              "workspaces:delete",
+              "roles:list",
+              "roles:get",
+              "roles:add",
+              "roles:patch",
+              "roles:delete",
+              "users:list",
+              "users:get",
+              "users:add",
+              "users:patch",
+              "users:delete",
+              "users:generateToken",
+              "users:validateToken",
+              "users:expireToken",
+              "misc:see_private"
+            ]
           },
-          "user": {
+          {
             "key": "user",
+            "filter": [],
             "permissions": [
               "access_system"
-            ],
-            "filter": []
+            ]
           },
-          "beacon": {
+          {
             "key": "user",
+            "filter": [],
             "permissions": [
               "beacon_insert"
-            ],
-            "filter": []
+            ]
           },
-          "reader": {
+          {
             "key": "user",
+            "filter": [],
             "permissions": [
               "access_system",
               "beacon_insert"
-            ],
-            "filter": []
+            ]
           }
-        }
+        ]
 
 + Response 401 (application/json)
 
@@ -479,7 +535,8 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
             "roles": [
               "root"
             ],
-            "username": "root"
+            "username": "root",
+            "workspace": "demo"
           },
           {
             "APIToken": "apitoken-beacon",
@@ -487,7 +544,8 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
             "roles": [
               "beacon"
             ],
-            "username": "beacon"
+            "username": "beacon",
+            "workspace": "demo"
           },
           {
             "APIToken": "apitoken-reader",
@@ -495,7 +553,8 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
             "roles": [
               "reader"
             ],
-            "username": "reader"
+            "username": "reader",
+            "workspace": "demo"
           }
         ]
 
@@ -524,6 +583,7 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
           "username": "newuser",
           "displayName": "new user",
           "filter": [],
+          "workspace": "demo",
           "roles": ["user"]
         }
 
@@ -560,6 +620,7 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
           "roles": [
             "user"
           ],
+          "workspace": "demo",
           "APIToken": null
         }
 
@@ -589,6 +650,7 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
           "roles": [
             "user"
           ],
+          "workspace": "demo",
           "APIToken": "apitoken-newuser"
         }
 
@@ -629,7 +691,16 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
 
         { "message": "user [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
-## Authentication [/users/{workspace}/generateToken{?APIToken}]
+# Group Authentication
+joola.io uses two types of security contexts, `token` and `APIToken`:
+
+- `token` is a short-lived (configurable) security token holding the user context and can be used to consume API endpoints on behalf of the user.
+- `APIToken` is a long-lived security token which is configured as part of the user account. Using an APIToken assumes that the token is secret and is used by the correct priviliged user.
+
+## Tokens [/tokens/{?APIToken}]
+
++ Parameters
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
 
 ### Generate Token [POST]
 + Request (application/json)
@@ -645,9 +716,21 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
 + Response 200 (application/json)
 
         {
-          "username": "newuser",
-          "displayName": "new user",
-          "roles": ["user"]
+          "user": {
+            "username": "newuser",
+            "password": "password",
+            "displayName": "new user",
+            "filter": [],
+            "roles": [
+              "user"
+            ],
+            "workspace": "demo",
+            "APIToken": null
+          },
+          "_": "0ektI1zId",
+          "timestamp": 1399620503649,
+          "last": 1399620503651,
+          "expires": 1406131703000
         }
 
 + Response 401 (application/json)
@@ -664,8 +747,98 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
 
 + Response 500 (application/json)
 
-        { "message": "user already exists", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+        { "message": "unknown error", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
+## Token [/tokens/{token}{?APIToken}]
+
++ Parameters
+    + token (required, string, `0NSGRgfxJ`) ... String `token` of the token to verify.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Validate a Token [GET]
+
++ Response 401 (application/json)
+
+        { "message": "Failed to validate token [1] [0NSGRgfxJ]", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 200 (application/json)
+
+        {
+          "user": {
+            "username": "newuser",
+            "password": "password",
+            "displayName": "new user",
+            "filter": [],
+            "roles": [
+              "user"
+            ],
+            "workspace": "demo",
+            "APIToken": null
+          },
+          "_": "0NSGRgfxJ",
+          "timestamp": 1399620503649,
+          "last": 1399620503651,
+          "expires": 1406131703000
+        }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "unknown error", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Delete a Token [DELETE]
+
++ Response 200 (application/json)
+
+        {}
+
++ Response 401 (application/json)
+
+        { "message": "Failed to validate token [1] [0NSGRgfxJ]", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "unknown error", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## API Token [/apitokens/{token}{?APIToken}]
+
++ Parameters
+    + token (required, string, `apitoken-demo`) ... The `APIToken` of to verify.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Validate an APIToken [GET]
+
++ Response 200 (application/json)
+
+        {
+          "username": "root",
+          "roles": [
+            "root"
+          ],
+          "displayName": "Administrator",
+          "APIToken": "apitoken-demo",
+          "filter": [],
+          "workspace": "demo"
+        }
+
++ Response 401 (application/json)
+
+        { "message": "Failed to validate api token [apitoken-demo]", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "unknown error", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
 # Group Permissions
 Permissions are hard-coded string values assigned to each API endpoint. Permissions work in conjunction with `Users` and `Roles` to form joola.io's role-based permissions system.

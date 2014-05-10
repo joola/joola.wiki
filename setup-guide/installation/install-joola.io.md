@@ -11,6 +11,10 @@ Node.js is a platform built on Chrome's JavaScript runtime for easily building f
 scalable network applications.  Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and 
 efficient, perfect for data-intensive real-time applications that run across distributed devices.
 
+###### Additional requirements for NodeJS
+- [Git][http://git-scm.com] version **1.8** or above `$ yum install git`
+- C++ compiler (like gcc) to be available on the machine `$ yum install gcc make`
+
 [Learn more about installing NodeJS](http://nodejs.org/download/)
 
 #### Redis
@@ -18,6 +22,8 @@ Redis is an open source, BSD licensed, advanced key-value store. It is often ref
 
 joola.io uses redis to store many different key-value pairs needed for its operation. We've chosen redis because of 
 its performance, scalability, redundancy and other capabilities.
+
+joola.io uses `node_redis` as the package responsible for Redis communication. `node_redis` supports the usage of `hiredis` which is a C++ library to support faster operations and communications between NodeJS packages and the Redis server.
 
 >
 **Note:** joola.io is designed to support more than a single key-value store type for its operation. In the future, 

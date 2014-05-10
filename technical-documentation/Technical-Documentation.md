@@ -9,7 +9,7 @@ The technical documentation review the joola.io architecture, know-how and detai
 
 #### Useful Resources
 - [[Basic Concepts]]
-- [API Documentation](Code-documentation)
+- [API Documentation](api-documentation)
 - [[Using the SDK]]
 - [[Examples]]
 - [[Workshops]]
@@ -41,4 +41,4 @@ This section describes the process and protocols we use throughout the developme
 - [Roadmap](product-roadmap)
 
 ## Code documentation
-This wiki also includes [REST API documentation](code-documentation).
+This wiki also includes [REST API documentation](api-documentation).

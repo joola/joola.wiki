@@ -12,4 +12,4 @@
 - [[Labs]]
 - [[Troubleshooting]]
 
-**[API Documentation](code-documentation)**
+**[API Documentation](api-documentation)**

@@ -201,7 +201,19 @@ Having multiple workspaces is the corner-stone for joola.io's multi-tenancy.
               "key": "workspace-name",
               "name": "Workspace Name",
               "description": null
-            } 
+            }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "workspace [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
 ### Update a Workspace [PATCH]
 + Request (application/json)
@@ -264,31 +276,741 @@ Notes related resources of the **Collections API**
 | key          | string | Collection unique key.                  |
 | name         | string | A nice display name for the Collection. |
 | description  | string | Collection description.                 |
+| strongTyped  | bool   | Is the collection strong typed?         |
+| dimensions  | array   | Array of dimensions part of the collection         |
+| metrics  | array   | Array of Metrics part of the collection         |
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### List all Collections [GET]
++ Response 200 (application/json)
+
+            [
+              {
+                "key": "demo-visits",
+                "strongTyped": "true",
+                "name": "demo-visits",
+                "dimensions": [
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "referrer",
+                    "key": "referrer"
+                  },
+                  {
+                    "datatype": "ip",
+                    "type": "dimension",
+                    "name": "ip",
+                    "key": "ip"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "userid",
+                    "key": "userid"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "os",
+                    "key": "os"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "engine",
+                    "key": "engine"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "browser",
+                    "key": "browser"
+                  },
+                  {
+                    "datatype": "date",
+                    "type": "dimension",
+                    "name": "timestamp",
+                    "key": "timestamp"
+                  }
+                ],
+                "description": ""
+              },
+              {
+                "key": "demo-clicks",
+                "strongTyped": "true",
+                "name": "demo-clicks",
+                "dimensions": [
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "referrer",
+                    "key": "referrer"
+                  },
+                  {
+                    "datatype": "ip",
+                    "type": "dimension",
+                    "name": "ip",
+                    "key": "ip"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "userid",
+                    "key": "userid"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "os",
+                    "key": "os"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "engine",
+                    "key": "engine"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "browser",
+                    "key": "browser"
+                  },
+                  {
+                    "datatype": "date",
+                    "type": "dimension",
+                    "name": "timestamp",
+                    "key": "timestamp"
+                  }
+                ],
+                "description": ""
+              },
+              {
+                "key": "demo-mousemoves",
+                "strongTyped": "true",
+                "name": "demo-mousemoves",
+                "dimensions": [
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "referrer",
+                    "key": "referrer"
+                  },
+                  {
+                    "datatype": "ip",
+                    "type": "dimension",
+                    "name": "ip",
+                    "key": "ip"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "userid",
+                    "key": "userid"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "os",
+                    "key": "os"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "engine",
+                    "key": "engine"
+                  },
+                  {
+                    "datatype": "string",
+                    "type": "dimension",
+                    "name": "browser",
+                    "key": "browser"
+                  },
+                  {
+                    "datatype": "date",
+                    "type": "dimension",
+                    "name": "timestamp",
+                    "key": "timestamp"
+                  }
+                ],
+                "description": ""
+              }
+            ]
+
+
+## Collection [/collections/{workspace}/{key}{?APIToken}]
 
 + Parameters
     + workspace (optional, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + key (required, string, `demo-visits`) ... String `key` of the Collection to perform action with.
     + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
 
-### List all Workspaces [GET]
+### Retrieve a Collection [GET]
 + Response 200 (application/json)
 
-        [
+    + Body
+
+            {
+              "key": "demo-visits",
+              "name": "demo-visits",
+              "strongTyped": "true",
+              "dimensions": [
+                {
+                  "datatype": "date",
+                  "type": "dimension",
+                  "name": "timestamp",
+                  "key": "timestamp"
+                },
+                {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "browser",
+                  "key": "browser"
+                },
+                {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "engine",
+                  "key": "engine"
+                },
+                {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "os",
+                  "key": "os"
+                },
+                {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "userid",
+                  "key": "userid"
+                },
+                {
+                  "datatype": "ip",
+                  "type": "dimension",
+                  "name": "ip",
+                  "key": "ip"
+                },
+                {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "referrer",
+                  "key": "referrer"
+                }
+              ],
+              "description": ""
+            }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "collection [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Update a Collection [PATCH]
++ Request (application/json)
+
+        { "description": "collection description" }
+
++ Response 200
+
           {
-            "key": "_test",
-            "description": "Workspace for internal joola.io tests",
-            "name": "joola.io Framework Tests"
-          },
-          {
-            "key": "_stats",
-            "description": "Stores internal statistics of joola.io",
-            "name": "Internal Stats"
-          },
-          {
-            "key": "demo",
-            "description": "A starter/playground workpsace",
-            "name": "Demo Workspace"
+            "key": "demo-visits",
+            "name": "demo-visits",
+            "strongTyped": "true",
+            "dimensions": [
+              {
+                "datatype": "date",
+                "type": "dimension",
+                "name": "timestamp",
+                "key": "timestamp"
+              },
+              {
+                "datatype": "string",
+                "type": "dimension",
+                "name": "browser",
+                "key": "browser"
+              },
+              {
+                "datatype": "string",
+                "type": "dimension",
+                "name": "engine",
+                "key": "engine"
+              },
+              {
+                "datatype": "string",
+                "type": "dimension",
+                "name": "os",
+                "key": "os"
+              },
+              {
+                "datatype": "string",
+                "type": "dimension",
+                "name": "userid",
+                "key": "userid"
+              },
+              {
+                "datatype": "ip",
+                "type": "dimension",
+                "name": "ip",
+                "key": "ip"
+              },
+              {
+                "datatype": "string",
+                "type": "dimension",
+                "name": "referrer",
+                "key": "referrer"
+              }
+            ],
+            "description": "collection description"
           }
-        ]
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 415 (application/json)
+
+        { "message": "unsupported media type.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "role [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Remove a Collection [DELETE]
++ Response 200
+
+        {}
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "collection [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## Dimensions [/collections/{workspace}/{collection}/dimensions{?APIToken}]
+Optional body will compose a joint metadata of collection and document.
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + collection (required, string, `demo-clicks`) ... String `Collection` of the Collection to perform action with.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Retrieve all Dimensions [GET]
++ Request (application/json)
+
+          {}
+
++ Response 200 (application/json)
+
+    + Body
+
+              [
+                {
+                  "datatype": "date",
+                  "name": "timestamp",
+                  "key": "timestamp"
+                },
+                {
+                  "datatype": "string",
+                  "name": "browser",
+                  "key": "browser"
+                },
+                {
+                  "datatype": "string",
+                  "name": "engine",
+                  "key": "engine"
+                },
+                {
+                  "datatype": "string",
+                  "name": "os",
+                  "key": "os"
+                },
+                {
+                  "datatype": "string",
+                  "name": "userid",
+                  "key": "userid"
+                },
+                {
+                  "datatype": "ip",
+                  "name": "ip",
+                  "key": "ip"
+                },
+                {
+                  "datatype": "string",
+                  "name": "referrer",
+                  "key": "referrer"
+                }
+              ]
+
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "dimension [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Create a Dimension [POST]
++ Request (application/json)
+
+        {
+          "key": "dimension-key",
+          "name": "dimension key",
+          "datatype": "string"
+        }
+
++ Response 200 (application/json)
+
+        {
+          "key": "dimension-key",
+          "name": "dimension key",
+          "datatype": "string"
+        }
+
++ Response 500 (application/json)
+
+        { "message": "dimension already exists", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## Dimension [/collections/{workspace}/{collection}/dimensions/{key}{?APIToken}]
+Optional body will compose a joint metadata of collection and document.
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + collection (required, string, `demo-clicks`) ... String `Collection` of the Collection to perform action with.
+    + key (required, string, `dimension-key`) ... String `key` of the Dimension to perform action with.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Retrieve a Dimension [GET]
++ Response 200 (application/json)
+
+    + Body
+
+            {
+              "key": "dimension-key",
+              "name": "dimension key",
+              "datatype": "string",
+              "description": ""
+            }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "dimension [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Update a Dimension [PATCH]
++ Request (application/json)
+
+        { "description": "a sample description for dimension-key" }
+
++ Response 200
+
+        {
+          "key": "dimension-key",
+          "name": "dimension key",
+          "datatype": "string",
+          "description": "a sample description for dimension-key"
+        }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 415 (application/json)
+
+        { "message": "unsupported media type.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "dimension [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Remove a Dimension [DELETE]
++ Response 200
+
+        {}
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "dimension [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## Metrics [/collections/{workspace}/{collection}/metrics{?APIToken}]
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + collection (required, string, `demo-clicks`) ... String `Collection` of the Collection to perform action with.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Retrieve all Metrics [GET]
++ Request (application/json)
+
+          {}
+
++ Response 200 (application/json)
+
+    + Body
+
+              [
+                {
+                  "datatype": "number",
+                  "name": "clicks",
+                  "key": "clicks"
+                }
+              ]
+
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "metric [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Create a Metric [POST]
++ Request (application/json)
+
+        {
+          "key": "metric-key",
+          "name": "metric key",
+          "datatype": "int",
+          "aggregation": "sum",
+          "prefix": null,
+          "suffix": null,
+          "formula": null,
+          "decimals": 0,
+          "description": ""
+        }
+
++ Response 200 (application/json)
+
+        {
+          "key": "dimension-key",
+          "name": "dimension key",
+          "datatype": "string"
+        }
+
++ Response 500 (application/json)
+
+        { "message": "metric already exists", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## Metric [/collections/{workspace}/{collection}/metrics/{key}{?APIToken}]
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + collection (required, string, `demo-clicks`) ... String `Collection` of the Collection to perform action with.
+    + key (required, string, `metric-key`) ... String `key` of the Metric to perform action with.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Retrieve a Metric [GET]
++ Response 200 (application/json)
+
+    + Body
+
+              {
+                "key": "metric-key",
+                "name": "metric key",
+                "datatype": "int",
+                "aggregation": "sum",
+                "prefix": null,
+                "suffix": null,
+                "formula": null,
+                "decimals": 0,
+                "description": ""
+              }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "metric [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Update a Metric [PATCH]
++ Request (application/json)
+
+        { "description": "a sample description for metric-key" }
+
++ Response 200
+
+        {
+          "key": "metric-key",
+          "name": "metric key",
+          "datatype": "int",
+          "aggregation": "sum",
+          "prefix": null,
+          "suffix": null,
+          "formula": null,
+          "decimals": 0,
+          "description": "a sample description for metric-key"
+        }
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 415 (application/json)
+
+        { "message": "unsupported media type.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "metric [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+### Remove a Metric [DELETE]
++ Response 200
+
+        {}
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "metric [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
+## Metadata [/collections/{workspace}/{key}/metadata{?APIToken}]
+Optional body will compose a joint metadata of collection and document.
+
++ Parameters
+    + workspace (required, string, `demo`) ... The `Workspace` of the collection performing the action.
+    + key (required, string, `demo-clicks`) ... String `key` of the Collection to perform action with.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### Retrieve a Collection Metadata [POST]
++ Request (application/json)
+
+          {}
+
++ Response 200 (application/json)
+
+    + Body
+
+              {
+                "timestamp": {
+                  "datatype": "date",
+                  "type": "dimension",
+                  "name": "timestamp",
+                  "key": "timestamp"
+                },
+                "browser": {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "browser",
+                  "key": "browser"
+                },
+                "engine": {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "engine",
+                  "key": "engine"
+                },
+                "os": {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "os",
+                  "key": "os"
+                },
+                "userid": {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "userid",
+                  "key": "userid"
+                },
+                "ip": {
+                  "datatype": "ip",
+                  "type": "dimension",
+                  "name": "ip",
+                  "key": "ip"
+                },
+                "referrer": {
+                  "datatype": "string",
+                  "type": "dimension",
+                  "name": "referrer",
+                  "key": "referrer"
+                },
+                "clicks": {
+                  "datatype": "number",
+                  "type": "metric",
+                  "name": "clicks",
+                  "key": "clicks"
+                },
+                "description": ""
+              }
+
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "collection [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
 
 # Group Roles
 joola.io uses `Roles` to assign `Permissions` to `Users`.
@@ -323,7 +1045,7 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Parameters
     + workspace (required, string, `demo`) ... String `workspace` of the Workspace containing the Role.
     + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
-    
+
 ### List all Roles [GET]
 + Response 200 (application/json)
 
@@ -412,11 +1134,11 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Response 403 (application/json)
 
         { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
-        
+
 + Response 415 (application/json)
 
         { "message": "unsupported media type.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
-        
+
 + Response 500 (application/json)
 
         { "message": "role already exists", "documentation_url": "http://github.com/joola/joola.io/wiki" }
@@ -446,7 +1168,7 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Response 403 (application/json)
 
         { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
-        
+
 + Response 500 (application/json)
 
         { "message": "role [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
@@ -455,8 +1177,8 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Request (application/json)
 
         { "filter": [["dimension", "eq", "value"]] }
-        
-+ Response 200 
+
++ Response 200
 
         {
           "key": "role-name",
@@ -473,11 +1195,11 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Response 403 (application/json)
 
         { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
-        
+
 + Response 415 (application/json)
 
         { "message": "unsupported media type.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
-        
+
 + Response 500 (application/json)
 
         { "message": "role [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
@@ -486,7 +1208,7 @@ Users can be assigned to multiple roles and since Filters are aggregative, they 
 + Response 200
 
         {}
-        
+
 + Response 401 (application/json)
 
         { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
@@ -691,6 +1413,56 @@ Users belong to a Workspace and any operations on a user must be within a Worksp
 
         { "message": "user [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
 
+## User Permissions [/users/{workspace}/{username}/permissions{?APIToken}]
+
++ Parameters
+    + workspace (required, string, `demo`) ... String `workspace` of the Workspace containing the User.
+    + username (required, string, `root`) ... String `username` of the User.
+    + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
+
+### List all User's permissions [GET]
++ Response 200 (application/json)
+
+        [
+          "access_system",
+          "manage_system",
+          "manage_users",
+          "beacon_insert",
+          "query_fetch",
+          "workspaces:list",
+          "workspaces:get",
+          "workspaces:add",
+          "workspaces:patch",
+          "workspaces:delete",
+          "roles:list",
+          "roles:get",
+          "roles:add",
+          "roles:patch",
+          "roles:delete",
+          "users:list",
+          "users:get",
+          "users:add",
+          "users:patch",
+          "users:delete",
+          "users:generateToken",
+          "users:validateToken",
+          "users:expireToken",
+          "users:permissions",
+          "misc:see_private"
+        ]
+
++ Response 401 (application/json)
+
+        { "message": "missing permission.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 403 (application/json)
+
+        { "message": "forbidden.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
++ Response 500 (application/json)
+
+        { "message": "user [{key}] does not exist.", "documentation_url": "http://github.com/joola/joola.io/wiki" }
+
 # Group Authentication
 joola.io uses two types of security contexts, `token` and `APIToken`:
 
@@ -852,7 +1624,7 @@ Permissions are hard-coded string values assigned to each API endpoint. Permissi
 
 + Parameters
     + APIToken (optional, string, `apitoken-demo`) ... The `APIToken` of the user performing the action.
-    
+
 ### List all Permissions [GET]
 + Response 200 (application/json)
 
@@ -890,7 +1662,7 @@ Permissions are hard-coded string values assigned to each API endpoint. Permissi
 
 
 # Group Configuration
-joola.io uses a central-configuration store to support a node-based deployment schema. 
+joola.io uses a central-configuration store to support a node-based deployment schema.
 This means that nodes will grab their configuration from central store and that any update to it is propogated to all nodes without a need to restart the service.
 
 Configuration keys are referenced with `:` as a separator, i.e. to change the web server interface port, use `interfaces:webserver:port`.
@@ -907,7 +1679,7 @@ To learn more about configuration, please refer to the [wiki](http://github.com/
 + Request (application/json)
 
     + Body
-        
+
             {"value": "8080"}
 
 + Response 200 (application/json)
@@ -927,7 +1699,7 @@ To learn more about configuration, please refer to the [wiki](http://github.com/
         {
           "key": "interfaces:webserver:port",
           "value": "8080"
-        }   
+        }
 
 + Response 401 (application/json)
 
@@ -941,12 +1713,12 @@ To learn more about configuration, please refer to the [wiki](http://github.com/
 + Request (application/json)
 
     + Body
-        
+
             {
               "key": "interfaces:webserver:port",
               "value": "8080"
-            }  
-            
+            }
+
 + Response 200 (application/json)
 
         {
@@ -1016,7 +1788,7 @@ Print out the unique identifier of the replying node.
 
         {
           "UID": "By8zwB85V"
-        }   
+        }
 
 + Response 401 (application/json)
 

@@ -42,6 +42,14 @@ we will offer support for additional store types.
 RabbitMQ is a messaging broker - an intermediary for messaging. It gives your applications a common platform to send and receive messages, and your messages a safe place to live until received.
 joola.io uses RabbitMQ to manage its message dispatch and routing and it is the basis of joola.io high performance.
 
+You will need to activate the STOMP protocol and make it available for joola.io:
+```bash
+$ [sudo] rabbitmq-plugins enable rabbitmq_stomp
+$ [sudo] service rabbitmq-server restart
+$ [sudo] rabbitmqctl status
+$ [sudo] rabbitmq-plugins list
+```
+
 >
 **Note:** joola.io is designed to support more than a single store type for its messaging layer. In the future, 
 we will offer support for additional store types.

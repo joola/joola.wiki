@@ -12,15 +12,9 @@ Setting up joola.io is a five step process:
 ## Step 1: Install joola.io
 joola.io is developed using [NodeJS][NodeJS], therefore, before starting you'll need to install node as part of your environment.
 Moving on, you'll need to install [MongoDB][Mongo], [Redis][Redis] and [RabbitMQ][RabbitMQ], these are used by the caching layer.
+We have compiled a more detailed set of instructions that you can find [here](install-joola.io). This might come in handy if you experience issues during the installation process.
 
 Now that we have the pre-requisits done, let's get to the real deal:
-```bash
-$ [sudo] npm install joola.io -g
-$ joola.io --demo
-``` 
-
-This will install joola.io as a global package on the machine. While this is a good solution for most developers, some wish to have side-by-side installations of joola.io running on the same box.
-So, another option is to install a local copy of joola.io.
 ```bash
 $ [sudo] mkdir /opt/joola.io
 $ [sudo] chown $USER /opt/joola.io

@@ -3,19 +3,17 @@
 The technical documentation review the joola.io architecture, know-how and details breakdown of internal processes.
 
 ## Getting Started
-- [Step 1. Setup joola.io](setting-up-joola.io)
-- [Step 2. Push Your Data](pushing-data)
-- [Step 3. Query, Analyze and Visualize](analytics-and-visualization)
-- [Step 4. Even more...](using-joola.io)
+- [Setup joola.io](setting-up-joola.io)
+- [Push Data](pushing-data)
+- [Query, Analyze and Visualize](analytics-and-visualization)
 
 #### Useful Resources
-- [[Using the SDK]]
 - [[Basic Concepts]]
+- [API Documentation](Code-documentation)
+- [[Using the SDK]]
 - [[Examples]]
 - [[Workshops]]
 - [[Labs]]
-- [[Troubleshooting]]
-- [[FAQ]]
 
 ## Architecture
 We've tried to keep things simple and divided the framework into the listed logical entities, each is aimed at serving a different aspect of the framework.

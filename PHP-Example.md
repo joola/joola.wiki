@@ -1,5 +1,6 @@
-## Pushing a document via beacon API
-```
+### Pushing a document via beacon API
+
+```php
 function sendToJoola($host, $workspace, $apitoken, $collection, $document) {                                                                              
 	$ch = curl_init('http://' . $host . ':8080/beacon/' . $workspace . '/' . $collection . '?APIToken=' . $apitoken);                                                                      
 	curl_setopt($ch, CURLOPT_CUSTOMREQUEST, "POST");                                                                     

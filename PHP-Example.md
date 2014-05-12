@@ -21,6 +21,6 @@ function beaconSend($host, $workspace, $apitoken, $collection, $document) {
 ```
 
 >
-TODO: 
+@orweinberger TODO: 
 - port should be a param.
 - add an example of you call the function.

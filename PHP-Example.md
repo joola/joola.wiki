@@ -6,7 +6,7 @@ The short example below uses a function called `beaconSend` to store documents w
 
 ```php
 function beaconSend($host, $port, $workspace, $apitoken, $collection, $document) {                                                                              
-	$ch = curl_init('$host . ':' . $port . '/beacon/' . $workspace . '/' . $collection . '?APIToken=' . $apitoken);                                                                      
+	$ch = curl_init($host . ':' . $port . '/beacon/' . $workspace . '/' . $collection . '?APIToken=' . $apitoken);                                                                      
 	curl_setopt($ch, CURLOPT_CUSTOMREQUEST, "POST");                                                                     
 	curl_setopt($ch, CURLOPT_POSTFIELDS, $document);                                                                  
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);                                                                      

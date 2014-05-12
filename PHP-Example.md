@@ -5,8 +5,8 @@
 The short example below uses a function called `beaconSend` to store documents within joola.io.
 
 ```php
-function beaconSend($host, $workspace, $apitoken, $collection, $document) {                                                                              
-	$ch = curl_init('http://' . $host . ':8080/beacon/' . $workspace . '/' . $collection . '?APIToken=' . $apitoken);                                                                      
+function beaconSend($host, $port, $workspace, $apitoken, $collection, $document) {                                                                              
+	$ch = curl_init('$host . ':' . $port . '/beacon/' . $workspace . '/' . $collection . '?APIToken=' . $apitoken);                                                                      
 	curl_setopt($ch, CURLOPT_CUSTOMREQUEST, "POST");                                                                     
 	curl_setopt($ch, CURLOPT_POSTFIELDS, $document);                                                                  
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);                                                                      
@@ -18,9 +18,8 @@ function beaconSend($host, $workspace, $apitoken, $collection, $document) {
 	$result = curl_exec($ch);
 	curl_close($ch);
 }
+
+beaconSend('http://joola.io', '8080', 'demo', 'apitoken-demo', 'demo', '{"visitor":1, "browser": "Chrome", "os": "Linux"}');
+
 ```
 
->
-@orweinberger TODO: 
-- port should be a param.
-- add an example of you call the function.

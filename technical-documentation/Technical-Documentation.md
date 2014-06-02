@@ -18,10 +18,11 @@ The technical documentation review the joola.io architecture, know-how and detai
 ## Architecture
 We've tried to keep things simple and divided the framework into the listed logical entities, each is aimed at serving a different aspect of the framework.
 
-- [Overview](architecture) - Internal processes
+- [Overview](architecture) - A high level overview of the framework
 - [Core](The-Core-Subsystem) - Internal processes
 - [Common](The-Common-Subsystem) - Shared modules and code
 - [Dispatch](The-Dispatch-Subsystem) - The grid messaging system
+- [Datastore](The-Datastore-Subsystem) - Where our data lives
 - [Query](The-Query-Subsystem) - Manages the aspects of querying the system
 - [Beacon](The-Beacon-Subsystem) - Handles the framework's internal cache
 - [Authentication](The-Authentication-Subsystem) - All authentication aspects of the framework

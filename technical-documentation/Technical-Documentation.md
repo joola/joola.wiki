@@ -7,14 +7,6 @@ The technical documentation review the joola.io architecture, know-how and detai
 - [Push Data](pushing-data)
 - [Query, Analyze and Visualize](analytics-and-visualization)
 
-#### Useful Resources
-- [[Basic Concepts]]
-- [API Documentation](api-documentation)
-- [[Using the SDK]]
-- [[Examples]]
-- [[Workshops]]
-- [[Labs]]
-
 ## Architecture
 We've tried to keep things simple and divided the framework into the listed logical entities, each is aimed at serving a different aspect of the framework.
 
@@ -28,6 +20,14 @@ We've tried to keep things simple and divided the framework into the listed logi
 - [Authentication](The-Authentication-Subsystem) - All authentication aspects of the framework
 - [Web Server](The-Webserver-Subsystem) - Serves web content to end users
 - [SDK](The-SDK-Subsystem) - Used to communicate with joola.io framework and manage it
+
+## Useful Resources
+- [[Basic Concepts]]
+- [API Documentation](api-documentation)
+- [[Using the SDK]]
+- [[Examples]]
+- [[Workshops]]
+- [[Labs]]
 
 ## The Development Process
 We aim to create the world's best mass-scale data analytics framework and for that, we need to have a solid and robust development process.

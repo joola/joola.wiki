@@ -1,6 +1,6 @@
 [**HOME**](Home) > **JOOLA.IO SETUP GUIDE**
 
-Setting up joola.io is a two step process. We start by installing joola.io and its stack of pre-requisite components, then you configure the framework according to your needs.
+Setting up joola.io is a two step process. Start by installing joola.io and its stack of pre-requisite components, then you configure the framework according to your needs.
  
 Below is a step-by-step guide for installing and visualizing your first event. Each step including a link to a more detailed explanation if it's required. 
 
@@ -20,31 +20,30 @@ Now that we have the pre-requisits done, let's get to the real deal:
 $ [sudo] mkdir /opt/joola.io
 $ [sudo] chown $USER /opt/joola.io
 $ cd /opt/joola.io
-$ npm install joola.io
-$ ./node_modules/joola/bin/joola.io
+$ npm install joola.io [--production]
+$ node ./node_modules/joola/bin/joola.io [--trace]
 ```
 
 The above example installs joola.io into a new directory within `/opt`. joola.io is installed without any special permissions required for out-of-the-box setup.
 
-**Note about ports:** installing joola.io without root permissions will not allow it to open ports lower than 1024 for security reasons. The default port is set to 8080 so this should not be an issue. However, should you wish to use port 80 or other lower than 1024, please run joola.io with root privileges.
-
-[Learn more about the pre-requisites and the installation process](install-joola.io)
-
-#### The demo
-Running joola.io for the first time with default configuration or by specifying the `--demo` switch loads joola.io 
-with our demo. The demo highlights the different aspects of joola.io and is a great asset as building blocks to your 
-custom joola.io implementation.
-
->
 **Note:** Default configuration assumes `localhost` for your pre-requisits, this means that you have Redis, MongoDB, etc... installed on `localhost` using the default configuration.
 If this is not the case, please refer to the [next step](#step-2-setup-system-configuration) of system configuration.
 
 Navigate your browser to `https://localhost:8081`. We have a welcome page made up especially for you and it will help you getting around.
 
+[Learn more about the pre-requisites and the installation process](install-joola.io)
+
+#### The demo
+joola.io default installation is available at `https://localhost:8081`. We have placed a default welcome page to allow you to play with the system and have an easy settling in.
+ This page should be removed of course, before going to production.
+
+The welcome page highlights the different aspects of joola.io and is a great asset as building blocks to your 
+custom joola.io implementation.
+
 <a name="step2" />
 ## Step 2: Setup system configuration
 By now you have joola.io installed and running (if you have pre-requisits installed on localhost).
-Make sure you take a look at the Demo Welcome Page, it should offer a good place to start.
+Make sure you take a look at the Welcome Page, it should offer a good place to start.
 Configuring the system can be done in several ways, by editing the configuration files, by using the API/SDK, or by using cURL, choose your flavor.
 
 #### Configuration Sections
@@ -121,7 +120,7 @@ joolaio.init({host: 'https://localhost:8081', APIToken: 'apitoken-beacon'}, func
     "visits": 1,
     "loadtime": 123
   };
-  joolaio.beacon.insert('collection-name', doc, function(err) { 
+  joolaio.beacon.insert('collection-demo', doc, function(err) { 
     console.log('Document saved');
   });
 });
@@ -136,15 +135,14 @@ That's it, your data is in joola.io, that's all it takes.
 Now comes the cool part, taking the data we gathered and drawing it on a canvas in different shapes and forms.
 Let's start with a simple query:
 ```js
-var joolaio = require('joola.io');
+var joolaio = require('joola.io.sdk');
 
-joolaio.dispatch.query.fetch({
+joolaio.query.fetch({
     timeframe:'last_30_minutes',
     interval: 'second',
-    realtime: true,
     dimensions: ['timestamp'],
-    metrics: ['x', 'y'],
-    collection: 'collection-name'
+    metrics: ['visits'],
+    collection: 'collection-demo'
     filter: null
   }, function (err, message) {
     console.log(err,message);
@@ -154,18 +152,26 @@ This will print out a JSON structure full with documents meeting the criteria.
 
 We can also use the above query to draw a timeline visualization of data.
 
-```js
-var joolaio = require('joola.io');
-var query = {
-    timeframe:'last_30_minutes',
-    interval: 'second',
-    realtime: true,
-    dimensions: ['timestamp'],
-    metrics: ['x', 'y'],
-    filter: null
-  };
-
-$('<div></div>').Timeline({query: query}).appendTo('body');
+```html
+<script src="https://localhost:8081/joola.io.js?APIToken=apitoken-demo"></script>
+<script>
+joolaio.events.on('ready', function(err) {
+  if (err)
+    throw err;
+    
+  var options = {
+    caption: 'Visits over Time',
+    query: {
+      timeframe: 'last_hour',
+      interval: 'minute',
+      dimensions: ['timestamp'],
+      metrics: ['visits'],
+      collection: 'collection-demo'
+    }
+  }
+  $('<div></div>').Timeline(options).appendTo('body');
+});
+</script>
 ```
 
 [Create your first visualization](your-first-visualization)

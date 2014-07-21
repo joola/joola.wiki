@@ -35,30 +35,10 @@ The list of permissions is system owned and cannot be changed by the user/operat
 ### Roles
 A role is a logical entity which holds several permissions and may have a filter associated with it.
 
-```js
-{
-  "key": "role-name",
-  "permissions": [
-    "access_system"
-  ],
-  "filter": []
-}
-```
-
 [Learn more about roles](roles)
 
 ### Users
 A user is a simple metadata collection describing a user that will access and use the system.
-
-```js
-{
-  "username": "newuser",
-  "password": "password",
-  "displayName": "new user",
-  "filter": [],
-  "roles": ["user"]
-}
-```
 
 [Learn more about users](users)
 

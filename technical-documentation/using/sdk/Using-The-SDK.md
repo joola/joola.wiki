@@ -109,6 +109,6 @@ Here's a short list of different examples relevant to the SDK. If you wish to le
 
 - [Security and Authentication](security-and-authentication)
 - [Pushing data](pushing-data)
-- [Query, analytics and visualization](analytics-and-visualization)
+- [Query, analytics and visualization](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaioviz)
 - [Collections and meta data](collections)
 - [Manage Organizations, users and roles](basic-concepts)

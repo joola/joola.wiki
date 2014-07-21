@@ -87,7 +87,7 @@ joolaio.init({host: 'https://localhost:8081', APIToken: 'apitoken-demo'}, functi
 
 At the end of the script execution we'll have a document collection (of a single document) with the sum of `123`.
 
-[**Learn more about data analytics and visualizations**](analytics-and-visualizations)
+[**Learn more about data analytics and visualizations**](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaioviz)
 
 
 [nodejs]: http://nodejs.org

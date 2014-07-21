@@ -86,7 +86,7 @@ The metric `value2` is described with specific requirements for average and pref
 - [Getting and using the SDK](using-the-sdk)
 - [Security and authentication](security-and-authentication)
 - **Pushing data**
-- [Query, analytics and visualization](analytics-and-visualization)
+- [Query, analytics and visualization](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaioviz)
 - [Collections and meta data](collections)
 - [Workspaces, users and roles](basic-concepts)
 - [Complete API documentation](sdk-api-documentation)

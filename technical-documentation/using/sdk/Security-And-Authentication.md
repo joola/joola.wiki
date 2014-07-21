@@ -59,7 +59,7 @@ For your app to be secure, you must ensure that sensitive tokens are never gener
 - [Getting and using the SDK](using-the-sdk)
 - **Security and authentication**
 - [Pushing data](pushing-data)
-- [Query, analytics and visualization](analytics-and-visualization)
+- [Query, analytics and visualization](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaioviz)
 - [Collections and meta data](collections)
 - [Workspaces, users and roles](basic-concepts)
 - [Complete API documentation](sdk-api-documentation)

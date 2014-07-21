@@ -88,4 +88,4 @@ joolaio.events.on('ready', function(err) {
 </script>
 ```
 
-[**Learn more about analytics and visualizations**](http://github.com/joola/joola.io/wiki/analytics-and-visualization)
+[**Learn more about analytics and visualizations**](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaioviz)

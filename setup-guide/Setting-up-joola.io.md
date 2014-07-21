@@ -128,7 +128,7 @@ joolaio.init({host: 'https://localhost:8081', APIToken: 'apitoken-beacon'}, func
 
 That's it, your data is in joola.io, that's all it takes.
 
-[Setup Your First Event now!](your-first-event)
+[Setup Your First Event now!](https://github.com/joola/joola.io/wiki/sdk-api-documentation#joolaiobeacon)
 
 <a name="step4" />
 ## Step 4: Visualize your data!

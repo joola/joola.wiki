@@ -4,7 +4,7 @@
 In order to use the SDK, you will first need to include it in either a webpage or a NodeJS package.  
 
 Since the SDK connects to a joola.io node, we need to have a running node of joola.io, for this walkthrough, 
-we're going to assume you will be using your localhost for running the node, i.e. `http://localhost:8080`. 
+we're going to assume you will be using your localhost for running the node, i.e. `https://localhost:8081`. 
 
 For installation instructions, please refer to [Installing joola.io](install-joola.io).
 
@@ -13,7 +13,7 @@ For installation instructions, please refer to [Installing joola.io](install-joo
 Create a webpage anywhere you wish and edit it to look something like below.
 
 ```html
-<script src="http://localhost:8080/joola.io.js"></script>
+<script src="https://localhost:8081/joola.io.js"></script>
 
 <script>
   console.log('joola.io object is:', joolaio);
@@ -73,8 +73,8 @@ joolaio.init(options, function (err, result) {
 In this example, the page/module receives the token in advance.
 ```js
 var options = {
-  host: 'http://localhost:8080',
-  token: 'token-1234'
+  host: 'https://localhost:8081',
+  token: '123456abcdef'
 }
 joolaio.init(options, function(err){
   if (err)
@@ -87,8 +87,8 @@ joolaio.init(options, function(err){
 In this example, the page/module will be using an APIToken.
 ```js
 var options = {
-  host: 'http://localhost:8080',
-  APIToken: '12345'
+  host: 'https://localhost:8081',
+  APIToken: 'apitoken-demo'
 }
 joolaio.init(options, function(err){
   if (err)
@@ -106,8 +106,8 @@ joolaio.events.on('core.ready', function(){
 });
 
 var options = {
-  host: 'http://localhost:8080',
-  token: 'token-1234'
+  host: 'https://localhost:8081',
+  token: '123456abcdef'
 }
 joolaio.init(options);
 ```

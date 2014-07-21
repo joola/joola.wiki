@@ -4,7 +4,7 @@ It's very easy to get data into joola.io. The technique to do so vary on the spe
 Before we start, we'll assume that you've already [installed your joola.io](setting-up-joola.io) and that you've read the [Using the SDK guide](using-the-sdk).
 
 >
-**NOTE:** We will be using APIToken 12345 and host http://localhost:8080 for our examples.
+**NOTE:** We will be using APIToken `apitoken-demo` and host `https://localhost:8081` for our examples.
 
 ### Basic Example
 ```js

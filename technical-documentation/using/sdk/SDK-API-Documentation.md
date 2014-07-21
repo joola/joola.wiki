@@ -49,7 +49,7 @@ Connects to a joola.io server with the following arguments:
 
 ```js
 var joolaio = require('joola.io.sdk');
-joolaio.init({host: 'http://localhost:8080', APIToken: '12345'}, function(err) {
+joolaio.init({host: 'https://localhost:8081', APIToken: 'apitoken-demo'}, function(err) {
   if (err)
     throw err;
   console.log('joola.io initialized', joolaio.VERSION);

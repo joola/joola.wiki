@@ -8,6 +8,15 @@ Each subsystem is responsible for a different aspect of the framework and it's n
 
 [Learn more about subsystems](architecture)
 
+### Workspaces
+A workspace is the outer most logical container available. Within workspaces reside collections, users, roles and all other metadata.
+We use workspaces in order to separate between metadata and allow secure store and delivery of data based on the workspace configuration.
+
+A common use case for workspaces is to support different environments. Using workspaces we can create for example a separate container for development, QA, staging, demo and production.
+ They all share the same joola.io framework, however each contains its own configuration.
+
+[Learn more about workspaces](workspaces)
+
 ### Collections
 A collection is a data store where documents (the actual bits of data) are persisted into joola.io cache. Collections also contain metadata that
 describe the stored data, for example, what dimensions and metrics the document contains.

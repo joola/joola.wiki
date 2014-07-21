@@ -1,10 +1,10 @@
 [**HOME**](Home) > **TECHNICAL DOCUMENTATION**
 
-Review of joola.io architecture, know-how and details breakdown of internal processes.
+Review of joola.io architecture, know-how and detailed breakdown of internal processes.
 
 - [Setup joola.io](setting-up-joola.io)
 - [Architecture](architecture)
-- [[Basic Concepts]]
+- [[Basic concepts]]
 - [API Documentation](api-documentation)
 - [SDK Documentation](sdk-api-documentation)
 - [The development process](the-development-process)

@@ -27,6 +27,41 @@ Data is introduced into the collection by [Beacon](the-beacon-subsystem) and lat
 
 [Learn more about collections](collections)
 
+### Permissions
+Each API endpoint has a permission assigned to it. Only users who are authorized with the required permission can access the endpoint.
+
+The list of permissions is system owned and cannot be changed by the user/operator.
+
+### Roles
+A role is a logical entity which holds several permissions and may have a filter associated with it.
+
+```js
+{
+  "key": "role-name",
+  "permissions": [
+    "access_system"
+  ],
+  "filter": []
+}
+```
+
+[Learn more about roles](roles)
+
+### Users
+A user is a simple metadata collection describing a user that will access and use the system.
+
+```js
+{
+  "username": "newuser",
+  "password": "password",
+  "displayName": "new user",
+  "filter": [],
+  "roles": ["user"]
+}
+```
+
+[Learn more about users](users)
+
 ### Dimensions: Describe data
 A dimension is an descriptive attribute or characteristic of an object that can be given different values.
 For example, a geographic location could have dimensions called Latitude, Longitude, or City Name.

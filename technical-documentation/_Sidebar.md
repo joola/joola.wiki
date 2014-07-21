@@ -6,9 +6,5 @@
 - [Pushing Data](pushing-data)
 - [Analytics and Visualization](Analytics-and-Visualization)
 - [Embedding](using-embedding)
-- [[Examples]]
-- [[Workshops]]
-- [[Labs]]
-- [[Troubleshooting]]
 
 **[API Documentation](api-documentation)**

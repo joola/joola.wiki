@@ -1,12 +1,13 @@
 [**HOME**](Home) > **JOOLA.IO SETUP GUIDE**
 
-Setting up joola.io is a five step process:
+Setting up joola.io is a two step process. We start by installing joola.io and its stack of pre-requisite components, then you configure the framework according to your needs.
+ 
+Below is a step-by-step guide for installing and visualizing your first event. Each step including a link to a more detailed explanation if it's required. 
 
 1. [Install joola.io](#step1)
 2. [Setup system configuration](#step2)
-3. [Define your collections](#step3)
-4. [Send your data](#step4)
-5. [Visualize your data!](#step5)
+3. [Send your data](#step3)
+4. [Visualize your data!](#step4)
 
 <a name="step1" />
 ## Step 1: Install joola.io
@@ -77,68 +78,61 @@ The framework ships with a pre-configured user `demo` and the default password o
 [Configure your System now!](Configuration)
 
 <a name="step3" />
-## Step 3 (optional): Define your collections
-joola.io is all about providing insight based on your data, but in order to do so it needs to know a few things about 
-your data, you need to describe it for joola.io.
-During this process we'll define collections, dimensions and metrics. Having these defintions allows us to categorize, correlate and map your data into meaningful insight.
+## Step 3: Send your data
+Feeding joola.io with data is very easy! 
 
-**Collections** are used to store *documents*. Collections describe the document, its dimensions, 
-metrics and other descriptive information and guidelines on how to process the documents into meaningful insight. 
+Using simple HTTP POST:
+```bash
+$ curl \
+     --include \
+     --request POST \
+     --header "Content-Type: application/json" \
+     --data-binary "[{
+       \"timestamp\": null,
+       \"article\": \"Sample Analytics\",
+       \"browser\": \"Chrome\",
+       \"device\": \"Desktop\",
+       \"engine\": \"Webkit\",
+       \"os\": \"Linux\",
+       \"userid\": \"demo@joo.la\",
+       \"ip\": \"127.0.0.1\",
+       \"referrer\": \"http://joo.la\",
+       \"visits\": 1,
+       \"loadtime\": 123
+     }]" \
+     https://localhost:8081/beacon/{workspace}/{collection}{?APIToken}
+```
 
-Here's a simple example of creating a new collection:
+Using the SDK:
 ```js
-//Definitions for new collections
-var newCollection = {
-  id: 'collection',
-  name: 'My First Collection',
-  description: 'This is my attempt with creating a collection',
-  type: 'data',
-    dimensions:{
-      "timestamp":{
-      "id":"timestamp",
-      "type":"timestamp",
-      "mapto":"timestamp"
-    }
-  },
-  metrics:{
-    "test":{
-      "id":"test",
-      "name":"test",
-      "type":"int",
-      "aggregation":"sum"
-    }
-  }
-}
+var joolaio = require('joola.io.sdk');
 
-//The actual instruction to add the new collection
-joolaio.dispatch.collections.add(newCollection, function(err, collection) { 
-  if (err) //if error, report it
-    throw err;
-  
-  //collection created succesfully, print it
-  console.log('New collection added', collection);
+joolaio.init({host: 'https://localhost:8081', APIToken: 'apitoken-beacon'}, function(err) {
+  var doc = {
+    "timestamp": null,
+    "article": "Sample Analytics",
+    "browser": "Chrome",
+    "device": "Desktop",
+    "engine": "Webkit",
+    "os": "Linux",
+    "userid": "demo@joo.la",
+    "ip": "127.0.0.1",
+    "referrer": "http://joo.la",
+    "visits": 1,
+    "loadtime": 123
+  };
+  joolaio.beacon.insert('collection-name', doc, function(err) { 
+    console.log('Document saved');
+  });
 });
 ```
 
-[Learn more about Collections](collections)
-
-<a name="step4" />
-## Step 4: Send your data
-Feeding joola.io with data is very easy! We include the Client SDK as a library in a NodeJS project or even a simple webpage, then we instruct it to save the data.
-```js
-	var joolaio = require('joola.io');
-	joolaio.dispatch.beacon.insert('collection', {
-		timestamp: new Date(),
-		x: event.X,
-		y: event.Y
-	});
-```
 That's it, your data is in joola.io, that's all it takes.
 
 [Setup Your First Event now!](your-first-event)
 
-<a name="step5" />
-## Step 5: Visualize your data!
+<a name="step4" />
+## Step 4: Visualize your data!
 Now comes the cool part, taking the data we gathered and drawing it on a canvas in different shapes and forms.
 Let's start with a simple query:
 ```js
@@ -150,6 +144,7 @@ joolaio.dispatch.query.fetch({
     realtime: true,
     dimensions: ['timestamp'],
     metrics: ['x', 'y'],
+    collection: 'collection-name'
     filter: null
   }, function (err, message) {
     console.log(err,message);
@@ -172,7 +167,6 @@ var query = {
 
 $('<div></div>').Timeline({query: query}).appendTo('body');
 ```
-
 
 [Create your first visualization](your-first-visualization)
 

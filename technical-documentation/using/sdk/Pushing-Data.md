@@ -88,7 +88,6 @@ The metric `value2` is described with specific requirements for average and pref
 - **Pushing data**
 - [Query, analytics and visualization](analytics-and-visualization)
 - [Collections and meta data](collections)
-- [Workspaces, users and roles](user-management)
-- [System health and stats](system-health)
+- [Workspaces, users and roles](basic-concepts)
 - [Complete API documentation](sdk-api-documentation)
 

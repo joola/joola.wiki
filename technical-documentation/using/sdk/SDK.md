@@ -8,9 +8,8 @@ The following sections cover the different aspects of the SDK and its usage.
 - [Security and authentication](security-and-authentication)
 - [Pushing data](pushing-data)
 - [Query, analytics and visualization](analytics-and-visualization)
-- [Collections and meta data](basic-concepts)
+- [Collections and meta data](collections)
 - [Workspaces, users and roles](basic-concepts)
-- [System health and stats](system-health)
 - [**Complete API documentation**](sdk-api-documentation)
 
 Also, make sure you check our [**examples**](examples) and [**workshops**](workshops).

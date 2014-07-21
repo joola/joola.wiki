@@ -111,5 +111,4 @@ Here's a short list of different examples relevant to the SDK. If you wish to le
 - [Pushing data](pushing-data)
 - [Query, analytics and visualization](analytics-and-visualization)
 - [Collections and meta data](collections)
-- [Manage Organizations, users and roles](user-management)
-- [System health and stats](system-health)
+- [Manage Organizations, users and roles](basic-concepts)

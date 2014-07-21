@@ -5,7 +5,6 @@
 - [Pushing data](pushing-data)
 - [Analytics and visualization](analytics-and-visualization)
 - [Collections and meta data](collections)
-- [Workspaces, users and roles](user-management)
-- [System health and stats](system-health)
+- [Workspaces, users and roles](basic-concepts)
 
 [**SDK API documentation**](sdk-api-documentation)

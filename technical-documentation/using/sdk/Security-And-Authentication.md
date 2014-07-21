@@ -61,6 +61,5 @@ For your app to be secure, you must ensure that sensitive tokens are never gener
 - [Pushing data](pushing-data)
 - [Query, analytics and visualization](analytics-and-visualization)
 - [Collections and meta data](collections)
-- [Workspaces, users and roles](user-management)
-- [System health and stats](system-health)
+- [Workspaces, users and roles](basic-concepts)
 - [Complete API documentation](sdk-api-documentation)

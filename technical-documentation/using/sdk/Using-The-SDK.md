@@ -49,7 +49,7 @@ $ node /tmp/joola.io-sdk-examples
 ## Step 2: Initialize and Authenticate
 From this point onward, usage is the same regardless of the manner you included/required the SDK.
 
-Before we can execute commands against the SDK, we need to initialize it.
+Before we can execute commands using the SDK, we need to initialize it.
 During this process we will instruct the SDK what [Security token](security-and-authentication) it should use. If 
 authentication completes successfully, then the SDK will be immediately ready for use.
 
@@ -98,21 +98,8 @@ joolaio.init(options, function(err){
 });
 ```
 
-If you prefer, you can employ another possible approach for initializing joola.io and wait on [event](the-sdk-subsystem#event-driven) stating the system is ready 
-for operation.
-```js
-joolaio.events.on('core.ready', function(){
-  console.log('joola.io is ready for work');
-});
-
-var options = {
-  host: 'https://localhost:8081',
-  token: '123456abcdef'
-}
-joolaio.init(options);
-```
-
 [Learn more about using Security Tokens](security-and-authentication)
+
 ## Step 3: Using the SDK
 The SDK allows you to control all aspects of the framework, so you'll find an API call for everything you need. 
 These include the management aspects of the framework, such as adding organizations, users and assigning roles and permissions.
@@ -126,14 +113,3 @@ Here's a short list of different examples relevant to the SDK. If you wish to le
 - [Collections and meta data](collections)
 - [Manage Organizations, users and roles](user-management)
 - [System health and stats](system-health)
-
-### What's next?
-
-- **Getting and using the SDK**
-- [Security and authentication](security-and-authentication)
-- [Pushing data](pushing-data)
-- [Query, analytics and visualization](analytics-and-visualization)
-- [Collections and meta data](collections)
-- [Workspaces, users and roles](user-management)
-- [System health and stats](system-health)
-- [Complete API documentation](sdk-api-documentation)

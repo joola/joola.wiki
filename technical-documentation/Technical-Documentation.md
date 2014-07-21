@@ -1,6 +1,6 @@
 [**HOME**](Home) > **TECHNICAL DOCUMENTATION**
 
-The technical documentation review the joola.io architecture, know-how and details breakdown of internal processes.
+Review of joola.io architecture, know-how and details breakdown of internal processes.
 
 ## Getting Started
 - [Setup joola.io](setting-up-joola.io)
@@ -19,7 +19,7 @@ We've tried to keep things simple and divided the framework into the listed logi
 - [Beacon](The-Beacon-Subsystem) - Handles the framework's internal cache
 - [Authentication](The-Authentication-Subsystem) - All authentication aspects of the framework
 - [Web Server](The-Webserver-Subsystem) - Serves web content to end users
-- [SDK](The-SDK-Subsystem) - Used to communicate with joola.io framework and manage it
+- [SDK](sdk) - Used to communicate with joola.io framework and manage it
 
 ## Useful Resources
 - [[Basic Concepts]]

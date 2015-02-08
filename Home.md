@@ -25,7 +25,7 @@ If this is your first time hearing about joola, we recommend starting with the [
 [contributing-image]: https://raw.github.com/joola/joola/develop/docs/images/contributing.png
 [issues-image]: https://raw.github.com/joola/joola/develop/docs/images/issues.png
 
-[about]: joola-overview
+[about]: https://github.com/joola/joola/wiki/joola-overview
 [techdocs]: https://github.com/joola/joola/wiki/Technical-documentation
 [setup]: https://github.com/joola/joola/wiki/Setting-up-joola
 [api-docs]: http://docs.joola.apiary.io/

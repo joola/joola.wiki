@@ -18,7 +18,7 @@ If this is your first time hearing about joola, we recommend starting with the [
 [architecture-doc]: https://github.com/joola/joola/wiki/Technical-architecture
 [talk-to-us]: https://github.com/joola/joola/wiki/Talk-to-us
 
-[about-image]: /images/about.png
+[about-image]: https://raw.github.com/joola/joola/develop/docs/images/about.png
 [techdocs-image]: https://raw.github.com/joola/joola/develop/docs/images/techdocs.png
 [setup-image]: https://raw.github.com/joola/joola/develop/docs/images/setup.png
 [api-docs-image]: https://raw.github.com/joola/joola/develop/docs/images/roadmap.png

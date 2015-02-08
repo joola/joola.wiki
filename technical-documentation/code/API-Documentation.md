@@ -1,5 +1,3 @@
-**View a live version of this page @ [http://docs.joola.apiary.io](http://docs.joola.apiary.io)**
-
 # joola
 [joola](http://github.com/joola/joola) is an open-source data analytics and visualization framework.
 To learn more about joola, installation, configuration and usage, please refer to our [wiki](http://github.com/joola/joola/wiki).

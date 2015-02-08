@@ -18,12 +18,12 @@ If this is your first time hearing about joola, we recommend starting with the [
 [architecture-doc]: https://github.com/joola/joola/wiki/Technical-architecture
 [talk-to-us]: https://github.com/joola/joola/wiki/Talk-to-us
 
-[about-image]: https://raw.github.com/joola/joola/develop/docs/images/about.png
-[techdocs-image]: https://raw.github.com/joola/joola/develop/docs/images/techdocs.png
-[setup-image]: https://raw.github.com/joola/joola/develop/docs/images/setup.png
-[api-docs-image]: https://raw.github.com/joola/joola/develop/docs/images/roadmap.png
-[contributing-image]: https://raw.github.com/joola/joola/develop/docs/images/contributing.png
-[issues-image]: https://raw.github.com/joola/joola/develop/docs/images/issues.png
+[about-image]: https://raw.github.com/joola/joola/develop/wiki/images/about.png
+[techdocs-image]: https://raw.github.com/joola/joola/develop/wiki/images/techdocs.png
+[setup-image]: https://raw.github.com/joola/joola/develop/wiki/images/setup.png
+[api-docs-image]: https://raw.github.com/joola/joola/develop/wiki/images/roadmap.png
+[contributing-image]: https://raw.github.com/joola/joola/develop/wiki/images/contributing.png
+[issues-image]: https://raw.github.com/joola/joola/develop/wiki/images/issues.png
 
 [about]: https://github.com/joola/joola/wiki/joola-overview
 [techdocs]: https://github.com/joola/joola/wiki/Technical-documentation

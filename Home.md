@@ -1,3 +1,4 @@
+<div class="hide">
 <img src="http://i.imgur.com/Kx6l8s3.png" alt="joola logo" title="joola" align="right" />
 
 Welcome to **joola** - the open-source data analytics framework.
@@ -11,7 +12,7 @@ If this is your first time hearing about joola, we recommend starting with the [
 | **[Tech Docs] [techdocs]**     | **[Setup Guide] [setup]**     | **[API Docs] [api-docs]**           | **[Contributing] [contributing]**           | **[About] [about]**     |
 |-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|-------------------------------------|
 | [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [api-docs-image]] [api-docs] | [![i4] [contributing-image]] [contributing] | [![i5] [about-image]] [about] |
-
+</div>
 
 [website]: http://joola
 
@@ -23,7 +24,7 @@ If this is your first time hearing about joola, we recommend starting with the [
 [setup-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/setup.png
 [api-docs-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/roadmap.png
 [contributing-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/contributing.png
-[issues-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/issues.png
+[issues-image]: https://raw.github.com/joola/joola/wiki/images/issues.png
 
 [about]: https://github.com/joola/joola/wiki/joola-overview
 [techdocs]: https://github.com/joola/joola/wiki/Technical-documentation

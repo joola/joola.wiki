@@ -1,6 +1,3 @@
-<div class="hide">
-<img src="http://i.imgur.com/Kx6l8s3.png" alt="joola logo" title="joola" align="right" />
-
 Welcome to **joola** - the open-source data analytics framework.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the joola project.
@@ -12,7 +9,7 @@ If this is your first time hearing about joola, we recommend starting with the [
 | **[Tech Docs] [techdocs]**     | **[Setup Guide] [setup]**     | **[API Docs] [api-docs]**           | **[Contributing] [contributing]**           | **[About] [about]**     |
 |-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|-------------------------------------|
 | [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [api-docs-image]] [api-docs] | [![i4] [contributing-image]] [contributing] | [![i5] [about-image]] [about] |
-</div>
+
 
 [website]: http://joola
 

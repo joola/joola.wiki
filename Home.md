@@ -1,32 +1,25 @@
-Welcome to **joola** - the open-source data analytics framework.
+---
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the joola project.
-If this is your first time hearing about joola, we recommend starting with the [joola website][website].
+layout: doc_index
+title: How can we help?
+description: Learn all about Joola and start visualizing your data.
 
+---
 
-###Quick navigation
+Joola allows you to focus on developing your product and what you do best while not needing to worry about developing a full scale data analytics solution for your users.
 
-| **[Tech Docs] [techdocs]**     | **[Setup Guide] [setup]**     | **[API Docs] [api-docs]**           | **[Contributing] [contributing]**           | **[About] [about]**     |
-|-------------------------------------|-------------------------------|-----------------------------------|---------------------------------------------|-------------------------------------|
-| [![i1] [techdocs-image]] [techdocs] | [![i2] [setup-image]] [setup] | [![i3] [api-docs-image]] [api-docs] | [![i4] [contributing-image]] [contributing] | [![i5] [about-image]] [about] |
+Push events of any type (visits, registrations, purchases, game play and more...) to Joola using a simple JSON format and then, using the SDK or REST API, explore and visualize your data.
 
+- [Terminology](Terminology.html)
+- [Download & install](Installing.html)
+- [Configuration](Configuration.html)
+- Data integration
+- Website integration
+- [REST API](REST.html)
+- [SDK](SDK.html)
+- About the project
 
-[website]: http://joola
+Joola's intuitive and powerful query API allows you to explore, analyze and visualize your data and the SDK includes powerful visualizations for gaining insight.
+You can use, add, modify and extend visualizations according to your needs.
 
-[architecture-doc]: https://github.com/joola/joola/wiki/Technical-architecture
-[talk-to-us]: https://github.com/joola/joola/wiki/Talk-to-us
-
-[about-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/about.png
-[techdocs-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/techdocs.png
-[setup-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/setup.png
-[api-docs-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/roadmap.png
-[contributing-image]: https://raw.githubusercontent.com/wiki/joola/joola/images/contributing.png
-[issues-image]: https://raw.github.com/joola/joola/wiki/images/issues.png
-
-[about]: https://github.com/joola/joola/wiki/joola-overview
-[techdocs]: https://github.com/joola/joola/wiki/Technical-documentation
-[setup]: https://github.com/joola/joola/wiki/Setting-up-joola
-[api-docs]: http://docs.joola.apiary.io/
-[contributing]: https://github.com/joola/joola/wiki/Contributing
-[issues]: https://github.com/joola/joola/issues
-
+Get started now with [installing your copy of Joola](Installing.html).

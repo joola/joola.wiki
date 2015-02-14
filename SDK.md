@@ -1,4 +1,10 @@
-[HOME](Home) > [SDK](sdk) > **API Documentation**
+---
+
+layout: doc_index
+title: Software Development Kit
+description: Joola's Javascript SDK provides a full management suite and powerful insight generation.
+
+---
 
 ### SDK API Documentation
 - [`joola`](#joola)
@@ -27,7 +33,7 @@
         - [`new PunchCard(options, [callback])`](#new-joolavizpunchcardoptions-callback)
     - [Timezones](#timezones)
     - [Additional Resources](#additional-resources)
-        
+
 ## `joola`
 
 #### `joola` properties
@@ -59,7 +65,7 @@ joola.init({host: 'https://localhost:8081', APIToken: 'apitoken-demo function(er
 ### `joola.beacon`
 
 Used to store, retrieve, update and delete documents within a [collection](http://github.com/joola/joola/wiki/Collections).
-A valid document is any JSON valid document. 
+A valid document is any JSON valid document.
 
 #### `joola.beacon.insert(collection, documents, [callback])`
 
@@ -76,7 +82,7 @@ joola.beacon.insert('visits', {username: 'thisisme', visits: 1}, function(err, s
 ```
 
 ##### Collection processing
-It's not required for a collection to be pre-defined before pushing the first document. 
+It's not required for a collection to be pre-defined before pushing the first document.
 In such a case, the meta of the document, or the top document in case of an array is used to build the collection's meta.
 
 When pushing a document with a new meta, the collection meta will get updated accordingly, however, the collection meta can only be expanded, i.e. more attributes added.
@@ -87,7 +93,7 @@ Documents are processed in the order they are sent, it is highly recommended tha
 Each document is assigned with a unique key based on its attributes (not metrics) and this key is checked when inserting new documents to prevent duplicates. Duplicate documents are not allowed and an error will be returned if a duplicate is found.
 
 When joola returns the saved document collection via the `callback` of the `joola.beacon.insert` call, each document in the array has two additional attributes:
- 
+
  - `saved` bool indicating if the save completed.
  - `error` string containing any error message from the underlying caching database.
 
@@ -117,8 +123,8 @@ Query joola for a set of documents based on criteria passed in `query`. Upon com
   - `aggregation` - aggregation type for the metric, currently supported: `sum`, `avg`, `ucount`, `min`, `max`.
   - `prefix` - string to add before the value, for example '$'.
   - `suffix` - string to add after the value, for example 'MB'.
-  - `decimals` - number of decimal points to return, for example: 4 will yield 1.1234. 
-  - `dependsOn` - if this is a calculated metric, then specify here what is the base metric for the calculation. 
+  - `decimals` - number of decimal points to return, for example: 4 will yield 1.1234.
+  - `dependsOn` - if this is a calculated metric, then specify here what is the base metric for the calculation.
   - `filter` - a [filter](#filters) object.
   - `transform` - a string containing a javascript function to run on the value before returning results. See [Dimension/Metric Transformations](#dimensionmetric-transformations) for more details.
   - `formula` - an object containing the formula defintions:
@@ -128,7 +134,7 @@ Query joola for a set of documents based on criteria passed in `query`. Upon com
 - `filter` - An array of [filters](#filters).
 - `realtime` - Specify that this is a realtime query and results are expected back from the server every 1 second.
 
-`callback` returns any `err` if encountered or null if none. `results` holds a JSON object with the structure detailed under [Query Response Structure](#query-response-structure). 
+`callback` returns any `err` if encountered or null if none. `results` holds a JSON object with the structure detailed under [Query Response Structure](#query-response-structure).
 
 ```js
 var query = {
@@ -145,7 +151,7 @@ joola.query.fetch(query, function(err, results) {
 
 ##### Query Result Structure
 
-Query results have the following structure:  
+Query results have the following structure:
 
 ```js
 {
@@ -247,7 +253,7 @@ We took the more common timeframes and created a shorthand string for them. Ther
 
 Intervals are based on the document's [timebucket](#), and the following are available: `second`, `minute`, `hour`, `day`, `month` and `year`.
 
-Also, there are two additional special attributes: 
+Also, there are two additional special attributes:
 - `timebucket.dow` stores the day of week
 - `timebucket.hod` stored the hour the day
 This two can be used when looking to compose visualizations or results based on day of week/hour of day, such as the [PunchCard](#joola-viz-punchcardoptions-callback) visualization.
@@ -301,7 +307,7 @@ var query = {
   interval: 'minute',
   dimensions: [],
   metrics: [{
-    key: 'visits', 
+    key: 'visits',
     name: 'Visit Count',
     formula: {
       dependsOn: ['visits', 'clicks'],
@@ -326,7 +332,7 @@ var query = {
   dimensions: [],
   metrics: [{
     key: 'bandwidth',
-    name: 'Bandwidth (KB)', 
+    name: 'Bandwidth (KB)',
     transform: 'function(value) { return value / 1024 ; }'
     }]
 };
@@ -341,12 +347,12 @@ joola.query.fetch(query, function(err, results) {
 Used to transform queries into meaningful insights and visualizations.
 
 All visualizations follow the same usage in an attempt to simply usage, however, all also include detailed options for controlling the visualization's specific attributes.
-Charting is provided by [HighCharts][highcharts], but the extensible nature of the visualizations support developers wishing to use an alternative charting engine. 
+Charting is provided by [HighCharts][highcharts], but the extensible nature of the visualizations support developers wishing to use an alternative charting engine.
 The chart object is available directly for developers via `[viz].chart`, more about this in the visualization's docs below.
- 
-Dropping visualizations on a page is very easy, but most usage cases will require a blend of visualizations working together and responding commonly to certain events, for this purpose we have `Canvas`. 
-Example: on a web page we have a couple of sparklines and metric boxes. We would like to be able to add a date box to the page and once the date range is updated, that all 
- visualizations react together to the change and update their contents to display results for the new range.  
+
+Dropping visualizations on a page is very easy, but most usage cases will require a blend of visualizations working together and responding commonly to certain events, for this purpose we have `Canvas`.
+Example: on a web page we have a couple of sparklines and metric boxes. We would like to be able to add a date box to the page and once the date range is updated, that all
+ visualizations react together to the change and update their contents to display results for the new range.
 To address this issue we'll add a `Canvas` to batch the visualizations on page and allow them to interact, more about this topic below.
 
 There are a few methods for drawing visualizations:

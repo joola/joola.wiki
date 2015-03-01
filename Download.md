@@ -3,6 +3,7 @@
 layout: doc
 title: Download & install
 description: Get up and running with a Joola cluster in under 5 minutes.
+permalink: /docs/download.html
 
 ---
 

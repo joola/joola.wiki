@@ -3,6 +3,7 @@
 layout: doc_index
 title: How can we help?
 description: Learn all about Joola and start visualizing your data.
+permalink: /docs/index.html
 
 ---
 

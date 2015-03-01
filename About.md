@@ -7,6 +7,7 @@ permalink: /docs/about.html
 
 ---
 
+
 Joola is a distributed data processing, analytics and visualization framework.
 The framework is designed as an end-to-end solution for data analytics that lets you connect your databases using JSON based mapping of dimensions and metrics.
 It exposes a RESTful API for querying the data, displaying and manipulating it.

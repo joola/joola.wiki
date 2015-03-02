@@ -72,7 +72,7 @@ A workspace is the outer most logical container available. Within workspaces res
 We use workspaces in order to separate between metadata and allow secure store and delivery of data based on the workspace configuration.
 
 A common use case for workspaces is to support different environments. Using workspaces we can create for example a separate container for development, QA, staging, demo and production.
- They all share the same joola framework, however each contains its own configuration.
+ They all share the same Joola framework, however each contains its own configuration.
 
 ```js
 [
@@ -97,9 +97,9 @@ A common use case for workspaces is to support different environments. Using wor
 [API documentation on managing Workspaces](https://github.com/joola/joola/wiki/api-documentation#group-workspaces)
 
 ## Collections
-A collection is a data store where documents (the actual bits of data) are persisted into joola cache. Collections also contain metadata that
+A collection is a data store where documents (the actual bits of data) are persisted into Joola cache. Collections also contain metadata that
 describe the stored data, for example, what dimensions and metrics the document contains.
-Collection metadate is represented in JSON and includes all required details on the data stored and its attributes. By referencing this metadata, joola interprets
+Collection metadate is represented in JSON and includes all required details on the data stored and its attributes. By referencing this metadata, Joola interprets
  queries into meaningful insights.
 
 Data is introduced into the collection by [Beacon](the-beacon-subsystem) and later [queried](the-query-subsystem) and visualized.
@@ -125,13 +125,13 @@ A user is a simple metadata collection describing a user that will access and us
 A dimension is an descriptive attribute or characteristic of an object that can be given different values.
 For example, a geographic location could have dimensions called Latitude, Longitude, or City Name.
 Values for the City Name dimension could be San Francisco, Berlin, or Singapore.
-Browser, Device, Date are all examples of dimensions that may appear as part of joola.
+Browser, Device, Date are all examples of dimensions that may appear as part of Joola.
 
 [Learn more about dimensions](dimensions)
 
 ## Metrics: Measure data
 Metrics are individual elements of a dimension that can be measured as a sum or a ratio.
 For example, the dimension City can be associated with a metric like Population, which would have a sum value of all the residents of the specific city.
-Visits, Page per Visit, and Average Visit Duration are examples of metrics that may be part of joola.
+Visits, Page per Visit, and Average Visit Duration are examples of metrics that may be part of Joola.
 
 [Learn more about metrics](metrics)

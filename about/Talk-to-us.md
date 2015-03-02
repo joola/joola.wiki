@@ -14,6 +14,6 @@ Here are the main channels we're running currently, we'd love to hear from you o
 - @itayw and @orjoola on GitHub.
 - [@getjoola][joola-twitter] on twitter.
 
-Get started now with [installing your copy of Joola](Download.html).
+Get started now with [installing your copy of Joola](../intro/download.html).
 
 [joola-twitter]: http://twitter.com/getjoola

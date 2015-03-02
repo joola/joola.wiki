@@ -1,11 +1,11 @@
 ---
 
-layout: doc_index
-title: Software Development Kit
-description: Joola's Javascript SDK provides a full management suite and powerful insight generation.
-permalink: /docs/sdk.html
+layout: doc_no_sidebar
+title: SDK Documentation
+permalink: /docs/dev/sdk-documentation.html
 
 ---
+
 
 ### SDK API Documentation
 - [`joola`](#joola)

@@ -11,15 +11,13 @@ Joola allows you to focus on developing your product and what you do best while 
 
 Push events of any type (visits, registrations, purchases, game play and more...) to Joola using a simple JSON format and then, using the SDK or REST API, explore and visualize your data.
 
-- [Download & install](Download.html)
-- [Running Joola](Using.html)
-- [Configuration](Configuration.html)
-- [Data stores]()
-- [Website integration]()
-- [Security and authentication]()
-- [REST API](http://docs.joola.apiary.io)
-- [SDK documentation](SDK.html)
-- [About the Joola project](About.html)
+- intro
+  - [installation][download-and-install]
+  - [configuration](intro/configuration-files.html)
+- config
+- scale
+- dev
+- about
 
 Joola's intuitive and powerful query API allows you to explore, analyze and visualize your data and the SDK includes powerful visualizations for gaining insight.
 You can use, add, modify and extend visualizations according to your needs.

@@ -28,19 +28,18 @@ When designing the specifications we must take into account that a task estimate
 Once we have the specifications for each task, the matching estimations and all required work, we can then approve the final list of issues to be covered in the iteration.
 
 ## Design/Develop/Test
-The actual code work begins, we design, develop and [test](code-testing) our work on a regular basis.
+The actual code work begins, we design, develop and [test](#Code-testing) our work on a regular basis.
 Git development process follows [Vincent Driessen's](http://twitter.com/nvie) suggested [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/) and is managed under GitHub.
-Code work should be carried out on branches and merged into the *develop* branch via managed pull-requests. When appropriate, a [release process](software-release-process) starts which merges *develop* into *master* via a *release branch*.
+Code work should be carried out on branches and merged into the *develop* branch via managed pull-requests. When appropriate, a release process starts which merges *develop* into *master* via a *release branch*.
 
-Code work must adhere to the [Coding Guidelines](coding-style-guidelines).
+Code work must adhere to the [Coding Guidelines](#Style-guide).
 
 ## Implement Systems
 Once the release is ready, according to the Release Management protocol, we can move on to implementation.
-We have multiple environments for ourselves and managed customers. The [Deployment](software-deployment) process must be followed by the Release Manager.
+We have multiple environments for ourselves and managed customers. The Deployment process must be followed by the Release Manager.
 
 ## Support Operations
 Following the release process we can move on to monitor and support. The goal of this phase is to ensure the released artifacts are performing well.
-Please refer to the [Monitoring and Alerts](monitoring-and-alerts) section for instructions on how this is managed.
 
 ## Evaluate Performance
 Another key part of the iteration is the evaluation phase. During this phase we will contact customers who received custom features and confirm their satisfaction and acceptance.

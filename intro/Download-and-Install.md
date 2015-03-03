@@ -7,16 +7,16 @@ permalink: /docs/intro/download.html
 
 ---
 
-Joola is written using Javascript and runs using Node.js/io.js, this means that it's compatible with all major operating systems and can be installed directly from the [npm](npm) registry.
-That said, Joola uses a variety of libraries for its operation, some require compiling as part of the installation process when using [npm](npm).
+Joola is written using Javascript and runs using Node.js/io.js, this means that it's compatible with all major operating systems and can be installed directly from the [npm](http://npmjs.org) registry.
+That said, Joola uses a variety of libraries for its operation, some require compiling as part of the installation process when using [npm](http://npmjs.org).
 This process may fail if supporting libraries are missing or on system we haven't tested in our labs.
 
 **We recommend** you install Joola using one of the package managers fitting your operating system. This will ensure Joola works and saves the need to re-compile libraries as part of the installation process.
 
 # Package managers
 
-Joola uses [packager.io](pkg) to package the framework on all of its dependencies into a single downloadable package.
-Packager.io uses [Heroku build packs](heroku) to package and then run Joola, this gives two immediate benefits, firstly Joola can scale vertically using a simple command `joola scale web=n` where `n` is the number of nodes to run.
+Joola uses [packager.io](http://packager.io) to package the framework on all of its dependencies into a single downloadable package.
+Packager.io uses [Heroku buildpacks](https://devcenter.heroku.com/articles/buildpacks) to package and then run Joola, this gives two immediate benefits, firstly Joola can scale vertically using a simple command `joola scale web=n` where `n` is the number of nodes to run.
 Also, it resolves you of the need to have Node.js/io.js installed on your machine.
 
 ## Ubuntu 14.04 (trusty)
@@ -59,7 +59,7 @@ sudo yum install joola
 
 # Download from NPM
 
-Joola is part of the [npm](npm) registry.
+Joola is part of the [npm](http://npmjs.org) registry.
 All other installation methods end up relying on the Joola's npm package, the main difference with other methods is that you do not need to pre-install node.js, the packaging process takes care of it for you.
 
 That said, working with Joola's npm package offers some benefits and better control over the execution of your node.
@@ -88,7 +88,7 @@ $ node joola.js
 ### Running as a service
 You can apply the same techniques for running Joola as a service as you would do with any other software, be it init.d, upstart and others.
 
-For us, a natural selection was a daemonizing software written in Javascript and run by node.js, [PM2](pm2). PM2 uses node.js' clustering features to scale your nodes vertically on a single machine.
+For us, a natural selection was a daemonizing software written in Javascript and run by node.js, [PM2](https://github.com/Unitech/pm2). PM2 uses node.js' clustering features to scale your nodes vertically on a single machine.
 
 ```bash
 $ npm install -g pm2
@@ -110,7 +110,7 @@ Joola can also be used as a Docker container, simply run:
 $ [sudo] docker run -p 8080:8080 joola/joola
 ```
 
-[Read more about Joola's Docker container](docker hub)
+[Read more about Joola's Docker container](https://registry.hub.docker.com/u/joola/joola/)
 
 # Vagrant
 

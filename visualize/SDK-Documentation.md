@@ -2,7 +2,7 @@
 
 layout: doc_no_sidebar
 title: SDK Documentation
-permalink: /docs/dev/sdk-documentation.html
+permalink: /docs/visualize/sdk-documentation.html
 
 ---
 
@@ -441,13 +441,3 @@ Pushing a new document via `joola.beacon.insert` with `timestamp=null` will resu
 
 ## Additional Resources
 We are in the process of adding additional documentation, examples and walk-throughs, but in the meantime, if you have any question, make sure you [drop us a line](#contact).
-
-### What's next?
-
-- [Getting and using the SDK](using-the-sdk)
-- [Security and authentication](security-and-authentication)
-- [Pushing data](pushing-data)
-- [Query, analytics and visualization](https://github.com/joola/joola/wiki/sdk-api-documentation#joolaviz)
-- [Collections and meta data](collections)
-- [Workspaces, users and roles](basic-concepts)
-- **Complete API documentation**

@@ -66,7 +66,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | `caption` | String | | **Optional**. A caption for the chart |
 | `chart` | Object |  | **Optional**. A Highcharts chart object |
 | `legend` | Boolean | true  | **Optional**. Display a legend for the chart |
-| `query` | Object |   | **Required**. The [query object](/v1.0/docs/the-query-object) |
+| `query` | Object |   | **Required**. The [query object](../dev/querying-data.html) |
 
 #Events
 

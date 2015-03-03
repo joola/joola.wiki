@@ -37,7 +37,7 @@ Here are all of Joola's configuration options, read further below on how these a
 | interfaces.webserver.headers | *none*  | *optional*, *Array* of HTTP headers for replies.
 | interfaces.repl.enabled | `false`  | *optional*, should REPL be available over TCP?
 | interfaces.repl.port | `1337`  | *optional*, port to listen on.
-| store.stats.punt.port | `3015`  | *optional*, [punt](punt) port to use when reporting stats.
+| store.stats.punt.port | `3015`  | *optional*, [punt](https://github.com/tj/punt) port to use when reporting stats.
 | store.config.redis.dsn | *none*  | *optional*, Redis DSN, i.e. `redis://127.0.0.1`.
 | store.config.zookeeper.connectionstring | *none*  | *optional*, Zookeeper connecting string, i.e. `localhost:2181`.
 | store.runtime.redis.dsn |*none*  | *optional*, Redis DSN.

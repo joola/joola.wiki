@@ -33,7 +33,7 @@ The response will look like this:
 }
 ```
 
-Since we've inserted only one event (from previous [Pushing An Event](pushing-an-event.html) example), the result will show 10. 
+Since we've inserted only one event (from previous [Pushing An Event](pushing-events.html) example), the result will show 10. 
 If you keep pushing events from the previous step, you'll see this counter increase accordingly.
 
 ## Visualization

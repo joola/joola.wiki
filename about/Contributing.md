@@ -34,10 +34,10 @@ The agreement between contributors and project is explicit, so Joola users can b
 For all contributions to Joola (be they software, bug fixes, configuration changes, documentation, or any other materials), we ask that contributors complete and sign a Contributor License Agreement.
 We have two different Contributor License Agreements (CLAs), depending on whether you are contributing in a personal or professional capacity. Both are based on the Apache Software Foundation's own CLAs, with modifications:
 
-* [Individual Contributor License Agreement v1.0] [indiv-cla]
-* [Software Grant and Corporate Contributor License Agreement v1.0] [corp-cla]
+* [Individual Contributor License Agreement v1.0][indiv-cla]
+* [Software Grant and Corporate Contributor License Agreement v1.0][corp-cla]
 
-Please complete and sign the most appropriate CLA for you. For more information, see our dedicated page on our [Contributor License Agreements](About.html#Contributor-License-Agreement).
+Please complete and sign the most appropriate CLA for you. 
 
 # Contributing to development
 Third-party patches are essential for keeping Joola great and we want to
@@ -96,7 +96,7 @@ please contact project admins to ensure you have been granted with an editor rol
 
 ## Submitting Changes
 
-* Sign the [Contributor License Agreement](About.html#Contributor-License-Agreement).
+* Sign the [Contributor License Agreement](#Contributor-License-Agreement).
 * Push your changes to a ticket branch in your fork of the repository.
 * Submit a pull request to the repository in the Joola organization.
 * Update your ticket to mark that you have submitted code and are ready for it to be reviewed.
@@ -122,3 +122,6 @@ To make edits to the code documentation (jsdoc), for the code repo (git://github
 make edits to the jsdoc comments in the code files located under `lib` and then submit a pull request.
 
 We are using a custom-tailored version of [jsdox](http://github.com/itayw/jsdox) for building our jsdoc documentation.
+
+[indiv-cla]: https://docs.google.com/forms/d/19gSbpRlV0HqdmkMmUCbZ18uDbAlSvvdGegtbNwqh0J0/viewform
+[corp-cla]: https://docs.google.com/forms/d/1pN2CWuN18yKCOwtv0hKY54LOJb3b2ua9qTlWH5MDrnM/viewform

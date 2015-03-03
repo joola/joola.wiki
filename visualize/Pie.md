@@ -39,9 +39,9 @@ The example below renders a Pie chart for the rounds played by the user's countr
         limit: 5,
         query: {
           timeframe: 'last_30_days', 
-          dimensions: ['user.country'],
-          metrics: ['rounds.played'],
-          collection: 'Gameplay'
+          dimensions: ['browser'],
+          metrics: ['visits'],
+          collection: 'visits'
         }
       });
     });

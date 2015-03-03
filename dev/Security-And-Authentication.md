@@ -11,7 +11,7 @@ Joola is a secure framework, this means that any request needs to have a securit
 
 There are three ways to authenticate through joola API. 
 
-# Direct REST API Access
+# Direct REST API access
 
 Requests that require authentication will return 404 Not Found, instead of 403 Forbidden, in some places. This is to prevent the accidental leakage of private information to unauthorized users.
 
@@ -85,7 +85,7 @@ joola.init(options, function(err){
 });
 ```
 
-# Generating Tokens Server-Side
+# Server-side token generation 
 
 For your app to be secure, you must ensure that sensitive tokens are never generated client-side. For this purpose, using the REST API, you can create a token on behalf of a user and communicate the secure token to the webpage for usage.
 

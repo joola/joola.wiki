@@ -116,7 +116,7 @@ A user is a simple metadata collection describing a user that will access and us
 [Learn more about users](http://docs.joola.apiary.io/#reference/users)
 
 
-# Dimensions: Describe data
+# Dimensions: describe data
 A dimension is an descriptive attribute or characteristic of an object that can be given different values. 
 For example, a geographic location could have dimensions called Latitude, Longitude, or City Name. 
 Values for the City Name dimension could be San Francisco, Berlin, or Singapore.
@@ -141,7 +141,7 @@ A ratio metric, like Population Density, could also be created with this data, g
 |Berlin|334|3.5 million|
 |Singapore|224|5.2 million|
 
-# Metrics: Measure data
+# Metrics: measure data
 Metrics are individual elements of a dimension that can be measured as a sum or a ratio. 
 For example, the dimension City can be associated with a metric like Population, which would have a sum value of all the residents of the specific city.
 Visits, Page per Visit, and Average Visit Duration are examples of metrics that may be part of joola.

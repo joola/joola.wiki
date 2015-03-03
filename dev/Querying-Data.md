@@ -1,6 +1,6 @@
 ---
 
-layout: doc_no_sidebar
+layout: doc
 title: Querying Data
 description: Learn how to query data from Joola for analysis or visualization.
 permalink: /docs/dev/querying-data.html

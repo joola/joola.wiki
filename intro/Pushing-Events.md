@@ -1,9 +1,9 @@
 ---
 
 layout: doc_no_sidebar
-title: Pushing An Event
-description: Read about Joola development and how you can help.
-permalink: /docs/intro/pushing-an-event.html
+title: Pushing Events
+description: The most important ingredient for data analytics, the data.
+permalink: /docs/intro/pushing-events.html
 
 ---
 

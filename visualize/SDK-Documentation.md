@@ -6,7 +6,6 @@ permalink: /docs/dev/sdk-documentation.html
 
 ---
 
-
 ### SDK API Documentation
 - [`joola`](#joola)
     - [`joola` properties](#joola-properties)

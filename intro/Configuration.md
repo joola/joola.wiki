@@ -3,7 +3,7 @@
 layout: doc
 title: Configuration
 description: Learn how to configure Joola to your needs and scale.
-permalink: /docs/config/configuration.html
+permalink: /docs/intro/configuration.html
 
 ---
 

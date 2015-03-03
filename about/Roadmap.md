@@ -32,7 +32,7 @@ The planned releases are as follows:
 
 In this section we set out an approximate map of the new components and capabilities we want to add to joola, segmented by sub-system and by time (aka priority).
 
-**Warning:** this schedule is approximate, and the items on it are subject to change. If you are interested in a specific functionality listed here, feel free to [Contact us](talk-to-us.html) to find out more about its likely path-to-release.
+**Warning:** this schedule is approximate, and the items on it are subject to change. If you are interested in a specific functionality listed here, feel free to [Contact us](../../about-us.html#Talk-to-us) to find out more about its likely path-to-release.
 
 The longer-term schedule of major developments is approximately as follows:
 

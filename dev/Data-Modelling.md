@@ -1,61 +1,85 @@
 ---
 
-layout: doc_no_sidebar
+layout: doc
 title: Data Modelling
-description: Learn how to model your data best for Joola
+description: Learn how to model your data best for Joola.
 permalink: /docs/dev/data-modelling.html
 
 ---
 
-Joola manages its data within Collections.
+Joola comes shipped with a simple in-memory (disk backed up) database for demo and development purposes.
 
-# Dimensions: Describe data
-A dimension is an descriptive attribute or characteristic of an object that can be given different values. 
-For example, a geographic location could have dimensions called Latitude, Longitude, or City Name. 
-Values for the City Name dimension could be San Francisco, Berlin, or Singapore.
-Browser, Device, Date are all examples of dimensions that may appear as part of joola.
+Moving forward, you'll need to choose a Data Store provider, for now we support both [MongoDB](../scale/mongodb.html) and [ElasticSearch](../scale/elasticsearch.html).
+Joola receives events from your applications and then transform the data and store it in one of the above stores. We try to keep manipulation to the minimum and make it usable for you outside of Joola's scope.
+
+# The event data
+
+Events are described in JSON, it contain anything that is JSON supported, including nesting of course. However, please note that Joola does not support query filters over arrays.
+
+Below you can see an example for such a JSON structure describing a `game round` event.
+
+```js
+{
+  "game": "The Matrix",
+  "user": {
+    "id": "194337",
+    "username": "itay",
+    "country": "Germany"
+  },
+  "device": {
+    "type": "mobile",
+    "make": "Apple"
+  },
+  "rounds": {
+    "played": 10,
+    "won": 7,
+    "lost": 3,
+    "duration_sec": 172
+  }
+}
+```
+
+## Automatic type detection
+
+When Joola receives the first event for a new collection, it will automatically do its best to detect the types of values passed. So from the above example, the `game` attribute will be recognized as `string` while `duration_sec` will be recognized as a `number`.
  
-Dimensions are system wide (based on the system/user permissions) and may appear in all of your reports, 
-though you might see different ones depending on the specific report. 
-Use them to help organize, segment, and analyze your data. In some reports, you can add and remove dimensions to see different aspects of your data.
+It's possible to override this detection, or to avoid it at all by [pre-creating your collection](http://docs.joola.apiary.io/#reference/collections/list-all-collections). 
 
-[Learn more about adding metrics](Setting-up-collections)
+### Overriding type detection
 
-### Relationship between dimensions and metrics
-Although dimensions and metrics can stand alone, they usually are used in conjunction with one another. 
-The values of dimensions and metrics and the relationships between those values is what creates meaning in your data. 
-For the greatest insights, dimensions are often associated with one or more metric.
+To override automatic type detection you need to structure your JSON event slightly different. In the example below, we'll override `rounds.played` to `string`:
 
-In this example, the City dimension can be associated with the metrics Population and Area. 
-A ratio metric, like Population Density, could also be created with this data, giving even more insight about each of these cities:
+```js
+{
+  "game": "The Matrix",
+  "user": {
+    "id": "194337",
+    "username": "itay",
+    "country": "Germany"
+  },
+  "device": {
+    "type": "mobile",
+    "make": "Apple"
+  },
+  "rounds": {
+    "played": {
+      "datatype": "string",
+      "value": 10,
+      }
+    },
+    "won": 7,
+    "lost": 3,
+    "duration_sec": 172
+  }
+}
+```
 
-|DIMENSION|METRIC|METRIC|
-|---------|------|------|
-|**City**|**Area (in sq. miles)**|**Population**|
-|San Francisco|231|800,000|
-|Berlin|334|3.5 million|
-|Singapore|224|5.2 million|
+# What data to send?
 
-# Metrics: Measure data
-Metrics are individual elements of a dimension that can be measured as a sum or a ratio. 
-For example, the dimension City can be associated with a metric like Population, which would have a sum value of all the residents of the specific city.
-Visits, Page per Visit, and Average Visit Duration are examples of metrics that may be part of joola.
+When deciding what data should be pushed into Joola remember the following:
 
-[Learn more about adding metrics](Setting-up-collections)
-
-### Relationship between dimensions and metrics
-Although dimensions and metrics can stand alone, they usually are used in conjunction with one another. 
-The values of dimensions and metrics and the relationships between those values is what creates meaning in your data. 
-For the greatest insights, dimensions are often associated with one or more metric.
-
-In this example, the City dimension can be associated with the metrics Population and Area. 
-A ratio metric, like Population Density, could also be created with this data, giving even more insight about each of these cities:
-
-|DIMENSION|METRIC|METRIC|
-|---------|------|------|
-|**City**|**Area (in sq. miles)**|**Population**|
-|San Francisco|231|800,000|
-|Berlin|334|3.5 million|
-|Singapore|224|5.2 million|
-
-[Create reports combining Dimensions and Metrics](Setting-up-reports)
+- Joola is not a database, store only data which is relevant for analytics and visualization.
+- Joola uses a NoSQL approach, so while some JOIN abilities exist, try to keep all event related information in a single JSON document.
+- Logs and other text based data can be used, however try to think what Metrics you're after.
+- The more data you have in Joola the slower the system is going to get and you'll require more resources for your provider, which you choose.
+- The underlying data store is completely in your control and you can apply optimization methods directly on it. 

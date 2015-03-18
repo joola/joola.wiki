@@ -16,6 +16,7 @@ The example below renders a 30-day timeline, day by day for the rounds played at
   joola.on('ready', function() {
     new joola.viz.Timeline({
       container: '#example',
+      caption: 'Timeline example',
       query: {
         timeframe: 'last_30_days', 
         interval: 'day', 
@@ -47,22 +48,35 @@ The example below renders a 30-day timeline, day by day for the rounds played at
   });
 </script>
 
+#Usage
+
+The Timeline visualization display a metric based on the event's timestamp.
+
+```js
+new joola.viz.Timeline(options, callback);
+```
+
 #Options
 
-Options can be passed via data attributes or JavaScript. For data attributes, append the option name to `data-`, as in `data-caption=""`.
+Options are passed via JavaScript.
 
 |  PROPERTY | TYPE  | DEFAULT  | DESCRIPTION |
 |---|---|---|---|
-| `container` | String | | **Required**. A valid selector for the target container |
-| `caption` | String | | **Optional**. A caption for the chart |
-| `chart` | Object |  | **Optional**. A Highcharts chart object |
-| `legend` | Boolean | true  | **Optional**. Display a legend for the chart |
-| `query` | Object |   | **Required**. The [query object](../dev/querying-data.html) |
-| `pickers` | Object |  | **Optional**. Holds reference to pickers |
-| `pickers.main` | Object | | Holds reference to the main picker |
-| `pickers.main.enabled` | Boolean | false | **Optional**. Show main metric picker |
-| `pickers.secondary` | Object | | Holds reference to the secondary picker |
-| `pickers.secondary.enabled` | Boolean | false | **Optional**. Show secondary metric picker |
+| `container` | String | | **Required**. A valid selector for the target container. |
+| `caption` | String | | **Optional**. A caption for the chart. |
+| `chart` | Object |  | **Optional**. A Highcharts chart object. |
+| `legend` | Boolean | true  | **Optional**. Display a legend for the chart. |
+| `query` | Object |   | **Required**. The [query object](../dev/querying-data.html). |
+| `pickers` | Object |  | **Optional**. Holds reference to pickers. |
+| `pickers.main.enabled` | Boolean | false | **Optional**. Show main metric picker. |
+| `pickers.secondary.enabled` | Boolean | false | **Optional**. Show secondary metric picker. |
+
+#Callback
+
+The `callback` function receives two parameters:
+
+- `err` includes an *err* object detailing the exception and its stack.
+- `ref` reference to the visualization object itself.
 
 #Events
 

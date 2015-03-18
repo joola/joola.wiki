@@ -16,6 +16,7 @@ The example below renders a Pie chart for the rounds played by the user's countr
   joola.on('ready', function() {
     new joola.viz.Pie({
       container: '#example',
+      caption: 'Pie chart example',
       limit: 5,
       query: {
         timeframe: 'last_30_days', 
@@ -34,8 +35,8 @@ The example below renders a Pie chart for the rounds played by the user's countr
 <script>
   $().ready(function(){
     joola.on('ready', function() {
-      new joola.viz.Pie({
-        container: '#example',
+    $('#example').Pie({
+        caption: 'Pie chart example',
         limit: 5,
         query: {
           timeframe: 'last_30_days', 
@@ -50,7 +51,7 @@ The example below renders a Pie chart for the rounds played by the user's countr
 
 #Usage
 
-The modal plugin toggles your hidden content on demand, via data attributes or JavaScript. It also adds .modal-open to the <body> to override default scrolling behavior and generates a .modal-backdrop to provide a click area for dismissing shown modals when clicking outside the modal.
+The Pie visualization display a metric grouped by a dimension.
 
 ```js
 new joola.viz.Pie(options, callback);
@@ -58,7 +59,7 @@ new joola.viz.Pie(options, callback);
 
 #Options
 
-Options can be passed via data attributes or JavaScript. For data attributes, append the option name to `data-`, as in `data-caption=""`.
+Options are passed via JavaScript.
 
 |  PROPERTY | TYPE  | DEFAULT  | DESCRIPTION |
 |---|---|---|---|
@@ -67,6 +68,15 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | `chart` | Object |  | **Optional**. A Highcharts chart object |
 | `legend` | Boolean | true  | **Optional**. Display a legend for the chart |
 | `query` | Object |   | **Required**. The [query object](../dev/querying-data.html) |
+
+
+#Callback
+
+The `callback` function receives two parameters:
+
+- `err` includes an *err* object detailing the exception and its stack.
+- `ref` reference to the visualization object itself.
+
 
 #Events
 

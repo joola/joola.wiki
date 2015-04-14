@@ -33,20 +33,18 @@ The example below renders a BarTable for the rounds played by user's country at 
 <div id="example"></div>
 
 <script>
-  $().ready(function(){
-    joola.on('ready', function() {
-      new joola.viz.BarTable({
-        container: '#example',
-        caption: 'Bar Table example',
-        headers: true,
-        query: {
-          timeframe: 'last_30_days', 
-          dimensions: [{key:'browser',name:'Browser'}],
-          metrics: ['visits'],
-          collection: 'visits',
-          sort:[['visits','DESC']]
-        }
-      });
+  joola.on('ready', function() {
+    new joola.viz.BarTable({
+      container: '#example',
+      caption: 'Bar Table example',
+      headers: true,
+      query: {
+        timeframe: 'last_30_days', 
+        dimensions: [{key:'browser',name:'Browser'}],
+        metrics: ['visits'],
+        collection: 'visits',
+        sort:[['visits','DESC']]
+      }
     });
   });
 </script>

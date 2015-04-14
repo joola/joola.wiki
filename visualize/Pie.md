@@ -33,18 +33,16 @@ The example below renders a Pie chart for the rounds played by the user's countr
 <div id="example"></div>
 
 <script>
-  $().ready(function(){
-    joola.on('ready', function() {
+  joola.on('ready', function() {
     $('#example').Pie({
-        caption: 'Pie chart example',
-        limit: 5,
-        query: {
-          timeframe: 'last_30_days', 
-          dimensions: ['browser'],
-          metrics: ['visits'],
-          collection: 'visits'
-        }
-      });
+      caption: 'Pie chart example',
+      limit: 5,
+      query: {
+        timeframe: 'last_30_days', 
+        dimensions: ['browser'],
+        metrics: ['visits'],
+        collection: 'visits'
+      }
     });
   });
 </script>

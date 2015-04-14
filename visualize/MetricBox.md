@@ -38,35 +38,33 @@ The example below renders a Metric Box for the rounds played by users at `Gamepl
     </div>
 </div>
 <script>
-  $().ready(function(){
-    joola.on('ready', function() {
-      new joola.viz.Metric({
-        container: '#example',
-        caption: 'Metric box example',
-        query: {
-          timeframe: 'last_30_days', 
-          dimensions: [],
-          metrics: ['visits'],
-          collection: 'visits'
-        }
-      });
-      
-      new joola.viz.Metric({
-        container: '#example2',
-        caption: 'Metric box example (w/ compare)',
-        query: [{
-          timeframe: 'last_2_days', 
-          dimensions: [],
-          metrics: ['visits'],
-          collection: 'visits',
-          type: 'compare'
-        },{
-          timeframe: 'last_1_days', 
-          dimensions: [],
-          metrics: ['visits'],
-          collection: 'visits'
-        }]
-      });
+  joola.on('ready', function() {
+    new joola.viz.Metric({
+      container: '#example',
+      caption: 'Metric box example',
+      query: {
+        timeframe: 'last_30_days', 
+        dimensions: [],
+        metrics: ['visits'],
+        collection: 'visits'
+      }
+    });
+    
+    new joola.viz.Metric({
+      container: '#example2',
+      caption: 'Metric box example (w/ compare)',
+      query: [{
+        timeframe: 'last_2_days', 
+        dimensions: [],
+        metrics: ['visits'],
+        collection: 'visits',
+        type: 'compare'
+      },{
+        timeframe: 'last_1_days', 
+        dimensions: [],
+        metrics: ['visits'],
+        collection: 'visits'
+      }]
     });
   });
 </script>

@@ -32,18 +32,16 @@ The example below renders a 30-day timeline, day by day for the rounds played at
 <div id="example"></div>
 
 <script>
-  $().ready(function(){
-    joola.on('ready', function() {
-      new joola.viz.Timeline({
-        container: '#example',
-        query: {
-          timeframe: 'last_30_days', 
-          interval: 'day', 
-          dimensions: ['timestamp'],
-          metrics: ['visits'],
-          collection: 'visits'
-        }
-      });
+  joola.on('ready', function() {
+    new joola.viz.Timeline({
+      container: '#example',
+      query: {
+        timeframe: 'last_30_days', 
+        interval: 'day', 
+        dimensions: ['timestamp'],
+        metrics: ['visits'],
+        collection: 'visits'
+      }
     });
   });
 </script>

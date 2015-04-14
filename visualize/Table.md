@@ -32,18 +32,16 @@ The example below renders a Table for the rounds played and avg. round duration 
 <div id="example"></div>
 
 <script>
-  $().ready(function(){
-    joola.on('ready', function() {
-      new joola.viz.Table({
-        container: '#example',
-        caption: 'Table example',
-        query: {
-          timeframe: 'last_30_days', 
-          dimensions: ['browser', 'engine'],
-          metrics: [{key: 'visits', collection: 'visits'}, {key: 'clicks', collection: 'clicks'}],
-          collection: 'visits'
-        }
-      });
+  joola.on('ready', function() {
+    new joola.viz.Table({
+      container: '#example',
+      caption: 'Table example',
+      query: {
+        timeframe: 'last_30_days', 
+        dimensions: ['browser', 'engine'],
+        metrics: [{key: 'visits', collection: 'visits'}, {key: 'clicks', collection: 'clicks'}],
+        collection: 'visits'
+      }
     });
   });
 </script>

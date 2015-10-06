@@ -76,7 +76,7 @@ A common use case for workspaces is to support different environments. Using wor
     "name": "joola Framework Tests"
   },
   {
-    "key": "_stats",
+    "key": ".joola-stats",
     "description": "Stores internal statistics of joola",
     "name": "Internal Stats"
   },
